@@ -1,0 +1,68 @@
+image: node:14-slim
+
+variables:
+  NPM_REGISTRY_MIRROR: https://mirrors.zcunsoft.com/repository/npm-central/
+  REGISTRY_MIRROR: docker.mirrors.zcunsoft.com
+  PRODUCTION_REGISTRY_IMAGE: $PRODUCTION_REGISTRY/clklog/ui-pro
+
+stages:
+  - build
+  - package
+  - release
+
+cache:
+  paths:
+  - node_modules/
+
+.set-docker-tag: &set-docker-tag
+  - if [[ $CI_COMMIT_REF_NAME == "main" ]];
+    then
+        export DOCKER_TAG=latest;
+    else
+        export DOCKER_TAG="${CI_COMMIT_REF_NAME}";
+    fi
+
+npm-build:
+  stage: build
+  before_script:
+  - npm config set registry $NPM_REGISTRY_MIRROR
+  - npm install
+  script:
+  - npm run build
+  artifacts:
+    name: "$CI_PROJECT_NAME-$CI_COMMIT_REF_NAME"
+    paths:
+    - dist/
+
+docker-build:
+  image:
+    name: gcr.io/kaniko-project/executor:debug
+    entrypoint: [""]
+  stage: package
+  cache: {}
+  script:
+  - *set-docker-tag
+  - mkdir -p /kaniko/.docker
+  - echo "{\"auths\":{\"$CI_REGISTRY\":{\"username\":\"gitlab-ci-token\",\"password\":\"$CI_JOB_TOKEN\"}}}" > /kaniko/.docker/config.json
+  - /kaniko/executor --context $CI_PROJECT_DIR --dockerfile $CI_PROJECT_DIR/Dockerfile --build-arg HTML_DIR="dist" --destination $CI_REGISTRY_IMAGE:$DOCKER_TAG --cache=true --registry-mirror=$REGISTRY_MIRROR
+
+release-production-image:
+  image:
+    name: gcr.io/kaniko-project/executor:debug
+    entrypoint: [""]
+  stage: release
+  dependencies: []
+  variables:
+    GIT_STRATEGY: none
+  cache: {}
+  script:
+  - *set-docker-tag
+  - mkdir -p /kaniko/.docker
+  - echo "{\"auths\":{\"$CI_REGISTRY\":{\"username\":\"gitlab-ci-token\",\"password\":\"$CI_JOB_TOKEN\"}, \"$PRODUCTION_REGISTRY\":{\"username\":\"$PRODUCTION_REGISTRY_USERNAME\",\"password\":\"$PRODUCTION_REGISTRY_PASSWORD\"}}}" > /kaniko/.docker/config.json
+  - echo "FROM $CI_REGISTRY_IMAGE:$DOCKER_TAG" | /kaniko/executor --context $CI_PROJECT_DIR --dockerfile /dev/stdin --destination $PRODUCTION_REGISTRY_IMAGE:$DOCKER_TAG
+  only:
+  - main
+  - demo
+  - demo-ups
+  - tags
+  - ui-cdp

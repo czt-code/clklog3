@@ -1,0 +1,24 @@
+INSERT INTO ${CLKLOG_LOG_DB}.user_trend
+SELECT 'week', 'revisit', t2.project_name
+     , concat(formatDateTime(t2.stat_date, '%F'), ' ', if(formatDateTime(dateAdd(t2.stat_date, 6), '%F') > ':previous_date', ':previous_date', formatDateTime(dateAdd(t2.stat_date, 6), '%F'))) AS stat_date
+     , ${table_alias}
+     , countDistinct(t2.user_id) - countDistinct(if(t3.user_id = '', NULL, t3.user_id)) AS revisit_count
+     , countDistinct(if(t3.user_id = '', NULL, t3.user_id)) as continuous_active_count, NOW() AS update_time
+FROM (
+         SELECT project_name, toStartOfWeek(stat_date, 1) AS stat_date, user_id
+              , lib, country, province
+         FROM ${CLKLOG_LOG_DB}.user_base_bydate t
+         WHERE is_first_day = 'false'
+           AND t.stat_date >= ':cal_date'
+           AND t.stat_date <= ':previous_date'
+     ) t2
+         LEFT JOIN (
+    SELECT user_id, project_name, stat_date
+    FROM ${CLKLOG_LOG_DB}.user_base_bydate
+    WHERE stat_date >= dateAdd(toDate(':cal_date 00:00:00'), -7)
+      AND stat_date <= toStartOfWeek(toDate(':previous_date 00:00:00'))
+) t3
+                   ON t2.user_id = t3.user_id
+                       AND t2.project_name = t3.project_name
+                       AND toStartOfWeek(t3.stat_date, 1) = toStartOfWeek(dateAdd(t2.stat_date, -7), 1)
+GROUP BY project_name, stat_date  ${array_group}

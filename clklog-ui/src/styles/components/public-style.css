@@ -1,0 +1,87 @@
+/*
+Copyright (c) [2023~2025] [ClkLog/上海至存网络科技有限公司]. All rights reserved.
+
+This program is made available under the terms of the [ClkLog] License
+which accompanies this distribution, can be obtained from the root directory of this project.
+ 
+产品名称：ClkLog
+产品型号：CDP企业版2.0
+授权方：上海至存网络科技有限公司
+受权方：福建省亿力信息技术有限公司
+授权ID：CLKLOG-CDP2.0-C5675A2F
+版本号：V2.2.2
+发布时间：2025-12-30
+*/
+
+.public-block {
+  margin: 20px;
+  box-sizing: border-box;
+}
+
+.public-radius {
+  border-radius: 6px;
+}
+
+.public-table-block {
+  box-sizing: border-box;
+  margin: 20px 0;
+  padding: 22px;
+  background: #fff;
+}
+
+.public-Table-minHeight {
+  margin-top: 15px;
+  box-sizing: border-box;
+}
+
+.public-echart-block {
+  margin: 20px 0;
+  width: 100%;
+  min-height: 300px;
+}
+
+.public-firstHead {
+  font-size: 15px;
+  font-weight: 600;
+  color: #4d4d4d;
+}
+
+.public-secondHead {
+  font-size: 15px;
+  font-weight: 500;
+  color: #4d4d4d;
+}
+
+.public-threeHead {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4d4d4d;
+}
+
+.public-tableHead {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 25px;
+  color: #4d4d4d;
+  margin-bottom: 20px;
+}
+
+.public-hoverItem {
+  border-radius: 6px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+}
+
+.public-hoverItem:hover {
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.2);
+}
+
+.Overview {
+  min-height: 118px;
+  background-color: #fff;
+  padding: 15px;
+}
+
+.public-visited-echarts {
+  font-size: 15px;
+  padding: 40px 20px 0;
+}

@@ -1,0 +1,87 @@
+server:
+  port: 8080
+logging:
+  file:
+    path: log
+spring:
+  application.name: clklog-init
+  datasource:
+    clickhouse:
+      jdbc-url: jdbc:clickhouse://10.10.220.188:8123/default
+      username: default
+      password:
+      driver-class-name: com.clickhouse.jdbc.ClickHouseDriver
+      socket_timeout: 300000
+    mysql:
+      jdbc-url: jdbc:mysql://10.10.223.231:3306/clklog?characterEncoding=UTF-8&useTimezone=true&serverTimezone=GMT%2B8
+      username: root
+      password: 123456
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      maximum-pool-size: 5
+  quartz:
+    job-store-type: jdbc
+    wait-for-jobs-to-complete-on-shutdown: false
+    overwrite-existing-jobs: true
+    auto-startup: true
+    properties:
+      org:
+        quartz:
+          scheduler:
+            instanceId: AUTO
+            instanceName: ClkLogScheduler
+          jobStore:
+            class: org.springframework.scheduling.quartz.LocalDataSourceJobStore
+            driverDelegateClass: org.quartz.impl.jdbcjobstore.StdJDBCDelegate
+            useProperties: false
+            tablePrefix: QRTZ_
+          threadPool:
+            class: org.quartz.simpl.SimpleThreadPool
+            threadCount: 5
+            threadPriority: 5
+            threadsInheritContextClassLoaderOfInitializingThread: true
+  redis:
+    # 地址
+    host: 10.10.220.37
+    # 端口，默认为6379
+    port: 6379
+    database: 0
+init:
+  log-db: clklog
+  quartz-enabled: true
+  calc-date-scope: -,-
+  stat-interval: 300000
+  sleep-millisec-after-one-script: 2000
+  event-session-across-day: 2
+  cluster-clickhouse: false
+  mysql-host: "mysql"
+  mysql-db: "clklog"
+  mysql-user-name: "root"
+  mysql-password:
+  quartz-scripts-cron: '0 */5 * * * ?'
+  resource-path:
+  script-path: 'scripts_based_on_userid'
+  script-init-path: 'scripts_init'
+  script-init-table-types: json,stat,cdp
+  system-start-date: 2024-03-01 00:00:00
+  quartz:
+    - 'area_detail_bydate,0 */1 * * * ?'
+    - 'flow_trend_bydate,0 */1 * * * ?'
+    - 'flow_trend_byhour,0 */1 * * * ?'
+    - 'searchword_detail_bydate,0 */1 * * * ?'
+    - 'device_detail_bydate,0 */1 * * * ?'
+    - 'session_detail_bydate,0 */1 * * * ?'
+    - 'visituri_session_bydate,0 */1 * * * ?'
+    - 'visituri_detail_bydate,0 */1 * * * ?'
+    - 'internal_searchword_detail_bydate,0 */1 * * * ?'
+    - 'os_detail_bydate,0 */1 * * * ?'
+    - 'sourcesite_detail_bydate_internal,0 */1 * * * ?'
+    - 'crashed_detail_bydate,0 */1 * * * ?'
+    - 'channel_overview,0 */1 * * * ?'
+    - 'user_trend,0 */1 * * * ?'
+    - 'user_detail_bysession,0 */1 * * * ?'
+    - 'user_detail_byinfo,0 */1 * * * ?'
+    - 'user_visituri_stat_bydate,0 */1 * * * ?'
+    - 'user_visit_stat_bydate,0 */1 * * * ?'
+    - 'user_life_bydate,0 */1 * * * ?'
+    - 'user_base_bydate,0 */1 * * * ?'
+    - 'user_base_summary_bydate,0 */1 * * * ?'

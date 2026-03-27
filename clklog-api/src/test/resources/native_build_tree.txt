@@ -1,0 +1,1 @@
+alltobid.ZCCarViewController,alltobid.ZCMyApplyListViewController,alltobid.ZCNewHomeViewController,com.alltobid.module.car.ApplyListActivity,com.alltobid.module.home.HomeShareViewFragment,com.alltobid.module.home.NewHomeFragment,com.alltobid.module.mine.MineFragment,com.alltobid.myapplication.MainActivity

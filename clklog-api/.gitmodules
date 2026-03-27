@@ -1,0 +1,6 @@
+[submodule "clklog-sql-builder"]
+	path = clklog-sql-builder
+	url = https://git.zcunsoft.com/clklog/pro/clklog-sql-builder.git
+[submodule "clklog-core"]
+	path = clklog-core
+	url = https://git.zcunsoft.com/clklog/pro/clklog-core.git

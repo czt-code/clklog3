@@ -1,0 +1,4 @@
+#!/bin/sh
+
+./mvnw release:prepare
+./mvnw release:perform -Darguments="-Dmaven.javadoc.skip=true -Dmaven.deploy.skip=true"

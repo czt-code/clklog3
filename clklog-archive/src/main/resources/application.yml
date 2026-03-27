@@ -1,0 +1,24 @@
+server:
+  port: 8080
+logging:
+  file:
+    path: log
+spring:
+  application.name: clklog-archive
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: clklog-consumer-for-archive
+      enable-auto-commit: false
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      max-poll-records: 100
+      session:
+        timeout:
+          ms: 60000
+    listener:
+      missing-topics-fatal: false
+clklog-archive:
+  thread-count: 2
+  topic: 'clklog'

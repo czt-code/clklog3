@@ -1,0 +1,53 @@
+<!--
+Copyright (c) [2023~2025] [ClkLog/上海至存网络科技有限公司]. All rights reserved.
+
+This program is made available under the terms of the [ClkLog] License
+which accompanies this distribution, can be obtained from the root directory of this project.
+ 
+产品名称：ClkLog
+产品型号：CDP企业版2.0
+授权方：上海至存网络科技有限公司
+受权方：福建省亿力信息技术有限公司
+授权ID：CLKLOG-CDP2.0-C5675A2F
+版本号：V2.2.2
+发布时间：2025-12-30
+-->
+
+
+<md-tabs class="md-tabs-fix" md-stretch-tabs="yes" md-border-bottom md-autoselect layout-fill md-selected="vars.selectedTabResultIndex" style="width: 100%;height: 100%">
+
+
+    <!-- !Show Processes! -->
+    <md-tab md-on-select="initProcessesTab()" layout-fill>
+        <md-tab-label>
+            Processes <i class="mdi mdi-18px mdi-palette-advanced"></i>
+        </md-tab-label>
+        <md-tab-body>
+            <div flex layout-fill ng-include="'app/metrics/processes.html'" ng-if="vars.active.Processes"></div>
+        </md-tab-body>
+    </md-tab>
+
+
+    <!-- !Overview! -->
+        <md-tab md-on-select="initOverviewTab()" ng-click="initOverviewTab()" layout-fill>
+            <md-tab-label>
+                Overview <i class="mdi mdi-18px mdi-table-large"></i>
+            </md-tab-label>
+            <md-tab-body>
+                <div ng-include="'app/metrics/overview.html'" ng-if="vars.active.Overview"></div>
+            </md-tab-body>
+        </md-tab>
+
+
+<!-- !Chart metrics! -->
+        <md-tab md-on-select="initChartTab()" layout-fill>
+            <md-tab-label>
+                Metrics <i class="mdi mdi-18px mdi-chart-bar"></i>
+            </md-tab-label>
+            <md-tab-body>
+                <div flex layout-fill ng-include="'app/metrics/metricschart.html'" ng-if="vars.active.Chart"></div>
+            </md-tab-body>
+        </md-tab>
+
+
+    </md-tabs>

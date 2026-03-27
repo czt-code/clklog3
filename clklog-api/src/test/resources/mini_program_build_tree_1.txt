@@ -1,0 +1,55 @@
+[{
+	"uriPath": "pages",
+	"parentUriPath": "",
+	"host": "",
+	"segment": "pages",
+	"splitChar": "/",
+	"leaves": [{
+		"uriPath": "pages/filter",
+		"parentUriPath": "pages",
+		"host": "",
+		"segment": "filter",
+		"splitChar": "/",
+		"leaves": [{
+			"uriPath": "pages/filter/index",
+			"parentUriPath": "pages/filter",
+			"host": "",
+			"segment": "index",
+			"splitChar": "/",
+			"leaves": [],
+			"originalUriPath": ["pages/filter/index"],
+			"startSplitChar": false
+		}, {
+			"uriPath": "pages/filter/detail",
+			"parentUriPath": "pages/filter",
+			"host": "",
+			"segment": "detail",
+			"splitChar": "/",
+			"leaves": [],
+			"originalUriPath": ["pages/filter/detail"],
+			"startSplitChar": false
+		}],
+		"originalUriPath": ["pages/filter/detail", "pages/filter/index"],
+		"startSplitChar": false
+	}, {
+		"uriPath": "pages/collect",
+		"parentUriPath": "pages",
+		"host": "",
+		"segment": "collect",
+		"splitChar": "/",
+		"leaves": [{
+			"uriPath": "pages/collect/index",
+			"parentUriPath": "pages/collect",
+			"host": "",
+			"segment": "index",
+			"splitChar": "/",
+			"leaves": [],
+			"originalUriPath": ["pages/collect/index"],
+			"startSplitChar": false
+		}],
+		"originalUriPath": ["pages/collect/index"],
+		"startSplitChar": false
+	}],
+	"originalUriPath": ["pages/collect/index", "pages/filter/detail", "pages/filter/index"],
+	"startSplitChar": false
+}]

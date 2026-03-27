@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean
+		class="com.zcunsoft.clklog.api.entity.ck.ChannelNativeQuery">
+		<property name="queryChannelOverview">
+			<value><![CDATA[
+			SELECT t1.lib AS channel, t1.pv, t1.ip_count, t1.visit_count, t1.uv
+		, t1.new_uv, t1.visit_time, t1.bounce_count, t1.time_scope, t2.uvCount
+FROM (
+	SELECT lib, sum(pv) AS pv, sum(ip_count) AS ip_count
+		, sum(visit_count) AS visit_count, sum(uv) AS uv
+		, sum(new_uv) AS new_uv, sum(visit_time) AS visit_time
+		, sum(bounce_count) AS bounce_count, time_scope
+	FROM (
+		SELECT lib, pv, ip_count, visit_count, uv
+			, new_uv, visit_time, bounce_count
+			, multiIf(stat_date >= :timetype1_start
+				AND stat_date <= :timetype1_end, :timetype1, stat_date >= :timetype2_start
+				AND stat_date <= :timetype2_end, :timetype2, NULL) AS time_scope
+		FROM flow_trend_bydate t
+		WHERE stat_date >= :timetype2_start and stat_date <= :timetype1_end and t.project_name = :projectName
+			AND t.is_first_day = 'all'
+			AND t.country = 'all'
+			AND t.province = 'all'
+	) t
+	GROUP BY t.lib, time_scope
+) t1
+	LEFT JOIN (
+		SELECT if(lib = '' ,'all',lib) as lib2, countDistinct(user_id) AS uvCount
+			, multiIf(stat_date >= :timetype1_start
+				AND stat_date <= :timetype1_end, :timetype1, stat_date >= :timetype2_start
+				AND stat_date <= :timetype2_end, :timetype2, NULL) AS time_scope
+		FROM user_base_bydate
+		WHERE stat_date >= :timetype2_start and stat_date <= :timetype1_end and project_name = :projectName
+		GROUP BY grouping sets((lib, time_scope),(time_scope))
+	) t2
+	ON t1.lib = t2.lib2
+		AND t1.time_scope = t2.time_scope
+			]]></value>
+		</property>
+	</bean>
+</beans>

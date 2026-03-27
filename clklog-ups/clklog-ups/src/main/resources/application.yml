@@ -1,0 +1,74 @@
+spring:
+  datasource:
+    mysql:
+      jdbc-url: jdbc:mysql://10.10.223.231:3306/clklog?characterEncoding=UTF-8&useTimezone=true&serverTimezone=GMT%2B8
+      username: root
+      password: 123456
+      driver-class-name: com.mysql.cj.jdbc.Driver
+    clickhouse:
+      jdbc-url: jdbc:clickhouse://10.10.220.188:8123/default
+      username: default
+      password:
+      driver-class-name: com.clickhouse.jdbc.ClickHouseDriver
+      connection-timeout: 20000
+      maximum-pool-size: 5
+  jpa:
+    show-sql: true
+    open-in-view: false
+  redis:
+    host: 10.10.220.37
+    port: 6379
+    database: 0
+    password:
+    lettuce:
+      pool:
+        min-idle: 4
+        max-idle: 4
+        max-active: 4
+
+server:
+  port: 8080
+
+token:
+  # 令牌自定义标识
+  header: Authorization
+  # 令牌密钥
+  secret: 74a095cfd67b4805a9f6da45dde5af4d
+  # 令牌有效期（默认30分钟）
+  expireTime: 300
+
+logging:
+  level:
+    "com.clickhouse.jdbc.internal.ClickHouseConnectionImpl": ERROR
+  file:
+    path: log
+
+clklog-common:
+  access-control-allow-origin-patterns: "*"
+springdoc:
+  swagger-ui:
+    enabled: true
+    tagsSorter: alpha
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+  group-configs:
+    - group: 'default'
+      paths-to-match: '/**'
+      packages-to-scan: com.zcunsoft.clklog.ups.controllers
+
+clklog-ups:
+  cluster-clickhouse: false
+  event-storage-implementation: json
+  #clickhouse 动态建的表所在库
+  database: clklog
+  #clickhouse 动态建的表分块存储路径
+  path: /clickhouse/tables/clklog/
+  job-rpc:
+    enable: true
+    #任务调度服务接口地址
+    url: http://localhost
+  #导出文件保留时间 单位天
+  export-file-expired: 3
+  #导出文件保存路径
+  export-file-path: /tmp/export

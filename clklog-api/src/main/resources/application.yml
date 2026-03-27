@@ -1,0 +1,62 @@
+springdoc:
+  swagger-ui:
+    enabled: true
+    tagsSorter: alpha
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+  group-configs:
+    - group: 'default'
+      paths-to-match: '/**'
+      packages-to-scan: com.zcunsoft.clklog.api.controllers
+server:
+  port: 8080
+spring:
+  config:
+    import:
+    - optional:dev.properties
+  application.name: clklog-api
+  datasource:
+    clickhouse:
+      jdbc-url: jdbc:clickhouse://localhost:8123/default
+      username: default
+      password:
+      driver-class-name: com.clickhouse.jdbc.ClickHouseDriver
+      connection-timeout: 20000
+      maximum-pool-size: 5
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
+    password:
+    lettuce:
+      pool:
+        min-idle: 4
+        max-idle: 4
+        max-active: 4
+token:
+  # 令牌自定义标识
+  header: Authorization
+  # 令牌密钥
+  secret: 74a095cfd67b4805a9f6da45dde5af4d
+  # 令牌有效期（默认30分钟）
+  expireTime: 300
+logging:
+  file:
+    path: log
+clklog-common:
+  access-control-allow-origin-patterns: "*"
+clklog-api:
+  project-name: clklogapp
+  event-storage-implementation: json
+  lib-type-map:
+    all: all,全部
+    android: Android,安卓
+    ios: iOS,苹果
+    js: js,网站
+    miniprogram: MiniProgram,微信小程序
+    harmonyos: HarmonyOS,鸿蒙
+    dotnet: DotNET,DotNET
+    cpp: cpp,cpp
+    java: Java,Java
+    python: python,python

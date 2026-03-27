@@ -1,0 +1,1 @@
+pages/filter/detail,pages/filter/index,pages/collect/index

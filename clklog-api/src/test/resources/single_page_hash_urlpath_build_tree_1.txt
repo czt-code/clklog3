@@ -1,0 +1,73 @@
+[{
+	"uriPath": "",
+	"parentUriPath": "",
+	"host": "",
+	"segment": "",
+	"splitChar": "/",
+	"leaves": [],
+	"originalUriPath": ["/", "/#/", "/#/setInfo", "/#/setInfo/location", "/#/setphone", "/#/shop", "/#/shop/"],
+	"startSplitChar": true
+}, {
+	"uriPath": "#",
+	"parentUriPath": "",
+	"host": "",
+	"segment": "#",
+	"splitChar": "/",
+	"leaves": [{
+		"uriPath": "#/shop",
+		"parentUriPath": "#",
+		"host": "",
+		"segment": "shop",
+		"splitChar": "/",
+		"leaves": [{
+			"uriPath": "#/shop/",
+			"parentUriPath": "#/shop",
+			"host": "",
+			"segment": "",
+			"splitChar": "/",
+			"leaves": [],
+			"originalUriPath": ["/#/shop/"],
+			"startSplitChar": true
+		}],
+		"originalUriPath": ["/#/shop", "/#/shop/"],
+		"startSplitChar": true
+	}, {
+		"uriPath": "#/setInfo",
+		"parentUriPath": "#",
+		"host": "",
+		"segment": "setInfo",
+		"splitChar": "/",
+		"leaves": [{
+			"uriPath": "#/setInfo/location",
+			"parentUriPath": "#/setInfo",
+			"host": "",
+			"segment": "location",
+			"splitChar": "/",
+			"leaves": [],
+			"originalUriPath": ["/#/setInfo/location"],
+			"startSplitChar": true
+		}],
+		"originalUriPath": ["/#/setInfo", "/#/setInfo/location"],
+		"startSplitChar": true
+	}, {
+		"uriPath": "#/",
+		"parentUriPath": "#",
+		"host": "",
+		"segment": "",
+		"splitChar": "/",
+		"leaves": [],
+		"originalUriPath": ["/#/"],
+		"startSplitChar": true
+	}, {
+		"uriPath": "#/setphone",
+		"parentUriPath": "#",
+		"host": "",
+		"segment": "setphone",
+		"splitChar": "/",
+		"leaves": [],
+		"originalUriPath": ["/#/setphone"],
+		"startSplitChar": true
+	}],
+	"originalUriPath": ["/#/", "/#/setInfo", "/#/setInfo/location", "/#/setphone", "/#/shop", "/#/shop/"],
+	"startSplitChar": true
+}]

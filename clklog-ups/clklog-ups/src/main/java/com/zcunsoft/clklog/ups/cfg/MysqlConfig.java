@@ -1,0 +1,85 @@
+// Copyright (c) [2023~2025] [ClkLog/上海至存网络科技有限公司]. All rights reserved.
+// 
+// This program is made available under the terms of the [ClkLog] License
+// which accompanies this distribution, can be obtained from the root directory of this project.
+//  
+// 产品名称：ClkLog
+// 产品型号：CDP企业版2.0
+// 授权方：上海至存网络科技有限公司
+// 受权方：福建省亿力信息技术有限公司
+// 授权ID：CLKLOG-CDP2.0-C5675A2F
+// 版本号：V2.2.2
+// 发布时间：2025-12-30
+
+package com.zcunsoft.clklog.ups.cfg;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.boot.autoconfigure.domain.EntityScan;
+import org.springframework.boot.orm.jpa.EntityManagerFactoryBuilder;
+import org.springframework.boot.orm.jpa.hibernate.SpringImplicitNamingStrategy;
+import org.springframework.boot.orm.jpa.hibernate.SpringPhysicalNamingStrategy;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Primary;
+import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
+import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
+import org.springframework.orm.jpa.JpaTransactionManager;
+import org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.annotation.EnableTransactionManagement;
+
+import javax.persistence.EntityManager;
+import javax.sql.DataSource;
+import java.util.HashMap;
+import java.util.Map;
+
+@Configuration
+@EnableTransactionManagement
+@EntityScan(basePackages = "com.zcunsoft.clklog.ups.domains")
+@EnableJpaRepositories(
+        basePackages = "com.zcunsoft.clklog.ups.repository",
+        entityManagerFactoryRef = "mysqlEntityManagerFactory",
+        transactionManagerRef = "mysqlTransactionManager")
+public class MysqlConfig {
+
+    @Autowired
+    @Qualifier("mysqlDataSource")
+    private DataSource mysqlDataSource;
+
+    protected Map<String, Object> jpaProperties() {
+        Map<String, Object> props = new HashMap<>();
+        props.put("hibernate.dialect", "org.hibernate.dialect.MySQL5InnoDBDialect");
+        props.put("hibernate.physical_naming_strategy", SpringPhysicalNamingStrategy.class.getName());
+        props.put("hibernate.implicit_naming_strategy", SpringImplicitNamingStrategy.class.getName());
+        return props;
+    }
+
+    @Bean(name = "mysqlEntityManagerFactory")
+    @Primary
+    public LocalContainerEntityManagerFactoryBean mysqlEntityManagerFactory(EntityManagerFactoryBuilder builder) {
+        return builder
+                .dataSource(mysqlDataSource)
+                .properties(jpaProperties())
+                .packages("com.zcunsoft.clklog.ups.domains")
+                .persistenceUnit("mysql")
+                .build();
+    }
+
+    @Bean(name = "mysqlEntityManager")
+    public EntityManager entityManager(EntityManagerFactoryBuilder builder) {
+        return mysqlEntityManagerFactory(builder).getObject().createEntityManager();
+    }
+
+    @Bean(name = "mysqlTransactionManager")
+    PlatformTransactionManager mysqlTransactionManager(EntityManagerFactoryBuilder builder) {
+        return new JpaTransactionManager(mysqlEntityManagerFactory(builder).getObject());
+    }
+
+    @Bean(name = "mysqlJdbcTemplate")
+    public NamedParameterJdbcTemplate mysqlJdbcTemplate(
+            @Qualifier("mysqlDataSource") DataSource dataSource) {
+        return new NamedParameterJdbcTemplate(dataSource);
+    }
+
+}

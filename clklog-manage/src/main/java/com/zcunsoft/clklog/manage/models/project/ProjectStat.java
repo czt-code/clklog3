@@ -1,0 +1,83 @@
+// Copyright (c) [2023~2025] [ClkLog/上海至存网络科技有限公司]. All rights reserved.
+// 
+// This program is made available under the terms of the [ClkLog] License
+// which accompanies this distribution, can be obtained from the root directory of this project.
+//  
+// 产品名称：ClkLog
+// 产品型号：CDP企业版2.0
+// 授权方：上海至存网络科技有限公司
+// 受权方：福建省亿力信息技术有限公司
+// 授权ID：CLKLOG-CDP2.0-C5675A2F
+// 版本号：V2.2.2
+// 发布时间：2025-12-30
+
+package com.zcunsoft.clklog.manage.models.project;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import io.swagger.v3.oas.annotations.media.Schema;
+import lombok.Data;
+
+import java.sql.Timestamp;
+
+/**
+ * 项目统计信息
+ */
+@Data
+public class ProjectStat {
+    /**
+     * 项目编码
+     */
+    @Schema(description = "项目编码", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private String projectName;
+
+    /**
+     * 日志数量
+     */
+    @Schema(description = "日志数量", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private Long logRecordCount;
+
+    /**
+     * 日志大小
+     */
+    @Schema(description = "日志大小", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private Long logSpaceSize;
+
+    /**
+     * 日志天数
+     */
+    @Schema(description = "日志天数", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private Integer logDays;
+
+    /**
+     * 最新日志时间
+     */
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
+    @Schema(description = "最新日志时间", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private Timestamp logLatestTime;
+
+    /**
+     * 首次入库时间
+     */
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
+    @Schema(description = "首次入库时间", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private Timestamp dbFirstTime;
+
+    /**
+     * 最近入库时间
+     */
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
+    @Schema(description = "最近入库时间", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private Timestamp dbLatestTime;
+
+    /**
+     * 数据库表记录数
+     */
+    @Schema(description = "数据库表记录数", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private Long dbRecordCount;
+
+    /**
+     * 数据库表占用空间大小
+     */
+    @Schema(description = "数据库表占用空间大小", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "")
+    private Long dbSpaceSize;
+}

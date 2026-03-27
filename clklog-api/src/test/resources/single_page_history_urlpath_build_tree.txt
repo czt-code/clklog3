@@ -1,0 +1,1 @@
+/web/detail/forgetPass,/web/user/cashout,/web/user/wallet,/ykj/list

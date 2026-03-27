@@ -1,0 +1,1919 @@
+13,13 PRO MAX
+13PRO,13PRO MAX
+14,14 Plus
+14PRO,14PRO MAX
+15PRO,15PRO MAX
+16,16 X
+16TH,16TH Plus
+1707,1707 A01
+1807,1807 A01
+1809,1809 A01
+2022,2022 L7
+360,QSN2211
+51cube,Zhangwanmini
+8848,8848 M5
+8848,8848 M6
+ALH,ALH BD00
+Amazon,Amazon SDY-AN00
+Amoi,AMOI0401
+Aosp,Aosp ON Crosshatch
+Aosp,Aosp ON IA Emulator
+Aosp,Aosp ON Intel Platform
+Apple,13PROMAX
+Apple,Apple BOT
+Apple,Apple iOS Device
+Apple,Apple iPad
+Apple,Apple iPhone
+Apple,Apple iPod
+Apple,Apple Macintosh
+Apple,I14PRO
+Apple,I15PRO
+Apple,I15PROMAX
+Apple,iPad6,11
+Apple,iPad7,11
+Apple,iPad8,11
+Apple,iPhone10,1
+Apple,iPhone10,2
+Apple,iPhone10,3
+Apple,iPhone11,2
+Apple,iPhone11,6
+Apple,iPhone11,8
+Apple,iPhone12,1
+Apple,iPhone12,3
+Apple,iPhone12,5
+Apple,iPhone12,8
+Apple,iPhone13,1
+Apple,iPhone13,2
+Apple,iPhone13,3
+Apple,iPhone13,4
+Apple,iPhone14,2
+Apple,iPhone14,3
+Apple,iPhone14,4
+Apple,iPhone14,5
+Apple,iPhone14,7
+Apple,iPhone14,8
+Apple,iPhone15,2
+Apple,iPhone15,3
+Apple,iPhone9,2
+Apple,P13PRO
+Aquos,R33
+Aries,Aries 10
+Asus,Asus AI2201 A
+Asus,Asus AI2201 F
+Asus,Asus I003DD
+Asus,Asus I005DA
+Asus,Asus I005DC
+Asus,Asus X00TD
+AVA,AVA PA00
+Baidu,Baidu Spider-Render
+BAL,BAL AN20
+BF,BF M20
+BOS,BOS A0
+brand,model
+CAT,CAT S3
+CAT,CAT S411J
+CAT,CAT T200
+China mobile,M836
+China mobile,SP100
+China mobile,SP200
+China mobile,SP210
+China mobile,SP300
+China telecom,TYH211U
+China telecom,TYH212U
+China telecom,TYH601M
+China telecom,TYH611M
+China telecom,TYH612M
+China telecom,TYH622M
+China telecom,TYH631M
+China telecom,TYH632M
+Cluster,Cluster Server-R2
+CM101S,CM101S 2-Ymkj
+Conquest,Conquest S20
+coolpad,CP03
+coolpad,CP16T
+Curl,Curl
+Dataprovider,Dataprovider Robot
+DCO,DCO AL00
+dim,DM2023666
+Dingtalk,Dingtalk BOT-LinkService
+DLT,DLT A0
+doogee,S110
+Doov,20200308
+Doov,20210518
+Doov,20230308
+Doov,Doov
+E900,E900 S
+F21,F21 PRO
+F22,F22 PRO
+Fairphone,Fairphone FP30
+FIO,FIO BD00
+GAR,GAR AN00
+GAR,GAR AN60
+Gigaset,Gigaset GS21081203
+Gionee,Gionee F205L
+Gionee,Gionee GN5006
+Gionee,Gionee I13 MAX
+Gionee,Gionee M7
+Gionee,Gionee S10
+Gionee,Gionee S10L
+Gionee,GN21P40
+Gionee,GNS2202A
+Gome,Gome 2016M25A
+Google,Google
+Google,Google Android SDK Built FOR X86
+Google,Google Nexus 4
+Google,Google Nexus 5
+Google,Google Nexus 5X
+Google,Google Nexus 7
+Google,Google Nexus ONE
+Google,Google Pixel 2
+Google,Google Pixel 3 XL
+Google,Google Pixel 4
+Google,Google Pixel 4 XL
+Google,Google Pixel 5
+Google,Google Pixel 6
+Google,Google Pixel 6 PRO
+Google,Google Pixel 7 PRO
+Google,Google Pixel 7A
+Google,Google SDK GPHONE64 ARM64
+gree,G0615D
+guoxinyun,Y09E
+guoxinyun,Y09W
+halove,HL3001
+Hebe,Hebe BD00
+Hera,Hera BD00
+Hisense,Hisense HLTE216M
+Hisense,Hisense HLTE300T
+Hisense,Hisense HLTE316T
+Hisense,HNR320T
+Honor,ANB-AN00
+Honor,ANY-AN00
+Honor,CA060VR
+Honor,EBG-AN10
+Honor,FNE-AN00
+Honor,GIA-AN00
+Honor,GIA-AN80
+Honor,JLH-AN00
+Honor,LLD-AL30
+Honor,NTH-AN00
+Honor,PGT-AN10
+Honor,SDY-AN00
+Honor,V10
+Honor,V9PRO
+Honor,VER-AN10
+HP,HP B-AN00
+HTC,HTC 2Q7A100
+HTC,HTC Magic 3 PRO MAX
+HTC,HTC Pico 4 PRO OS5.8.2 Like Quest
+HTC,HTC U-3W
+HTC,HTC VR V1
+Huawei,50PRO
+Huawei,ANA-AN00
+Huawei,AQM-AL00
+Huawei,CET-AL00
+Huawei,CET-AL60
+Huawei,DCO-AL00
+Huawei,ELS-AN00
+Huawei,Huawei ABR-AL00
+Huawei,Huawei ABR-AL60
+Huawei,Huawei ABR-AL80
+Huawei,Huawei ABR-AL90
+Huawei,Huawei ADA-AL00
+Huawei,Huawei ADA-AL00U
+Huawei,Huawei ADT-AN00
+Huawei,Huawei ADY-AL00
+Huawei,Huawei AGM3-W09HN
+Huawei,Huawei AGS2-AL00HN
+Huawei,Huawei AGS3-W00E
+Huawei,Huawei AGS5-W00
+Huawei,Huawei AGS-L09
+Huawei,Huawei AGT-AN00
+Huawei,Huawei AKA-AL10
+Huawei,Huawei ALA-AN70
+Huawei,Huawei ALI-AN00
+Huawei,Huawei ALI-NX1
+Huawei,Huawei ALN-AL00
+Huawei,Huawei ALN-AL10
+Huawei,Huawei ALN-AL80
+Huawei,Huawei ALP-AL00
+Huawei,Huawei ALP-AN00
+Huawei,Huawei ALP-TL00
+Huawei,Huawei ALT-AL00
+Huawei,Huawei ALT-AL10
+Huawei,Huawei ALT-AN00
+Huawei,Huawei ALT-L29
+Huawei,Huawei ANA-AN00
+Huawei,Huawei ANA-NX9
+Huawei,Huawei ANA-TN00
+Huawei,Huawei ANB-AN00
+Huawei,Huawei Android Mobile
+Huawei,Huawei ANE-AL00
+Huawei,Huawei ANE-LX2J
+Huawei,Huawei ANE-TL00
+Huawei,Huawei ANG-AN00
+Huawei,Huawei ANN-AN00
+Huawei,Huawei ANP-AN00
+Huawei,Huawei ANY-AN00
+Huawei,Huawei ANY-NX1
+Huawei,Huawei AQM-AL00
+Huawei,Huawei AQM-AL10
+Huawei,Huawei AQM-TL00
+Huawei,Huawei ARE-AL00
+Huawei,Huawei ARE-AL10
+Huawei,Huawei ARS-AL00
+Huawei,Huawei ART-AL00M
+Huawei,Huawei ART-AL00X
+Huawei,Huawei ART-TL00X
+Huawei,Huawei ASK-AL00X
+Huawei,Huawei ASK-AL20
+Huawei,Huawei AUM-AL20
+Huawei,Huawei AUM-TL20
+Huawei,Huawei BAC-AL00
+Huawei,Huawei BAC-TL00
+Huawei,Huawei BAH2-AL10
+Huawei,Huawei BAH3-AL00
+Huawei,Huawei BAH3-W09
+Huawei,Huawei BAH3-W59
+Huawei,Huawei BAH4-AL10
+Huawei,Huawei BAH4-W09
+Huawei,Huawei BAL-AL00
+Huawei,Huawei BAL-AL60
+Huawei,Huawei BAL-AL80
+Huawei,Huawei BAL-L49
+Huawei,Huawei BKK-AL00
+Huawei,Huawei BKK-AL10
+Huawei,Huawei BKL-AL00
+Huawei,Huawei BKL-AL20
+Huawei,Huawei BKL-TL10
+Huawei,Huawei BLA-AL00
+Huawei,Huawei BLA-L29
+Huawei,Huawei BLA-TL00
+Huawei,Huawei BLK-AL00
+Huawei,Huawei BLN-AL10
+Huawei,Huawei BLN-AL30
+Huawei,Huawei BLN-AL40
+Huawei,Huawei BLN-TL10
+Huawei,Huawei BMH-AN1
+Huawei,Huawei BMH-AN10
+Huawei,Huawei BMH-AN20
+Huawei,Huawei BMH-TN10
+Huawei,Huawei BND-AL00
+Huawei,Huawei BND-AL10
+Huawei,Huawei BND-TL10
+Huawei,Huawei BNE-AL00
+Huawei,Huawei BNE-LX3
+Huawei,Huawei BON-AL00
+Huawei,Huawei BRA-AL00
+Huawei,Huawei BRQ-AL00
+Huawei,Huawei BRQ-AN00
+Huawei,Huawei BRT-AN09
+Huawei,Huawei BRT-W09
+Huawei,Huawei BST-AN00
+Huawei,Huawei BTK-W00
+Huawei,Huawei BVL-AN00
+Huawei,Huawei BVL-AN16
+Huawei,Huawei BVL-AN20
+Huawei,Huawei BZT-W09
+Huawei,Huawei CDL-AN50
+Huawei,Huawei CDY-AN00
+Huawei,Huawei CDY-AN20
+Huawei,Huawei CDY-AN90
+Huawei,Huawei CDY-AN95
+Huawei,Huawei CDY-NX9B
+Huawei,Huawei CDY-TN00
+Huawei,Huawei CDY-TN20
+Huawei,Huawei CDY-TN90
+Huawei,Huawei CET-AL00
+Huawei,Huawei CET-AL60
+Huawei,Huawei CET-LX9
+Huawei,Huawei CHA-AL80
+Huawei,Huawei CHL-AL00
+Huawei,Huawei CHL-AL60
+Huawei,Huawei CHL-AN00
+Huawei,Huawei CLK-AN00
+Huawei,Huawei CLK-LX2
+Huawei,Huawei CLT-AL00
+Huawei,Huawei CLT-AL01
+Huawei,Huawei CLT-L09
+Huawei,Huawei CLT-L29
+Huawei,Huawei CMA-AN00
+Huawei,Huawei CMA-AN40
+Huawei,Huawei CMR-W09
+Huawei,Huawei CND-AN00
+Huawei,Huawei COL-AL10
+Huawei,Huawei COR-AL00
+Huawei,Huawei COR-AL10
+Huawei,Huawei COR-TL10
+Huawei,Huawei CRT-AN00
+Huawei,Huawei CRT-NX1
+Huawei,Huawei CTR-AL00
+Huawei,Huawei CTR-AL20
+Huawei,Huawei DBR-W00
+Huawei,Huawei DBR-W10
+Huawei,Huawei DBY-W09
+Huawei,Huawei DCO-AL00
+Huawei,Huawei DIO-AN00
+Huawei,Huawei DRA-AL00
+Huawei,Huawei DUA-AL00
+Huawei,Huawei DUB-AL00
+Huawei,Huawei DUB-AL00A
+Huawei,Huawei DUB-AL20
+Huawei,Huawei DUB-TL00
+Huawei,Huawei DUK-AL20
+Huawei,Huawei DUK-TL30
+Huawei,Huawei DVC-AN00
+Huawei,Huawei DVC-AN20
+Huawei,Huawei DVC-TN20
+Huawei,Huawei EBG-AN00
+Huawei,Huawei EBG-AN10
+Huawei,Huawei EBG-TN00
+Huawei,Huawei EDI-AL10
+Huawei,Huawei ELE-AL00
+Huawei,Huawei ELE-L29
+Huawei,Huawei ELE-TL00
+Huawei,Huawei ELI-AN00
+Huawei,Huawei ELN-W09
+Huawei,Huawei ELP-AN00
+Huawei,Huawei ELS-AN00
+Huawei,Huawei ELS-AN10
+Huawei,Huawei ELS-N39
+Huawei,Huawei ELS-NX9
+Huawei,Huawei ELS-TN00
+Huawei,Huawei ELZ-AN00
+Huawei,Huawei ELZ-AN10
+Huawei,Huawei ELZ-AN20
+Huawei,Huawei EML-AL00
+Huawei,Huawei EML-L29
+Huawei,Huawei EML-TL00
+Huawei,Huawei Enjoy 9S
+Huawei,Huawei EVA-AL10
+Huawei,Huawei EVA-CL00
+Huawei,Huawei EVA-TL00
+Huawei,Huawei EVE-AL00
+Huawei,Huawei EVR-AL00
+Huawei,Huawei EVR-AN00
+Huawei,Huawei FGD-AL00
+Huawei,Huawei FIG-AL10
+Huawei,Huawei FIG-TL10
+Huawei,Huawei FIN-AL60
+Huawei,Huawei FIN-AL60A
+Huawei,Huawei FLA-AL10
+Huawei,Huawei FLA-AL20
+Huawei,Huawei FLA-TL10
+Huawei,Huawei FMN-AN00
+Huawei,Huawei FNE-AN00
+Huawei,Huawei FNE-NX9
+Huawei,Huawei FOA-AL00
+Huawei,Huawei FRD-AL00
+Huawei,Huawei FRI-AN00
+Huawei,Huawei FRI-AN10
+Huawei,Huawei FRI-NX9
+Huawei,Huawei FRL-AN00A
+Huawei,Huawei FRL-TN00
+Huawei,Huawei GDI-W09
+Huawei,Huawei GEM-703L
+Huawei,Huawei GIA-AN00
+Huawei,Huawei GIA-AN80
+Huawei,Huawei GLA-AL00
+Huawei,Huawei GLK-AL00
+Huawei,Huawei GLK-TL00
+Huawei,Huawei GOT-AL09
+Huawei,Huawei GOT-W09
+Huawei,Huawei Hamz-AN00
+Huawei,Huawei HBN-AL00
+Huawei,Huawei HBN-AL10
+Huawei,Huawei HBN-AL80
+Huawei,Huawei HBP-AL00
+Huawei,Huawei HEY2-W09
+Huawei,Huawei HEY-W09
+Huawei,Huawei HJC-AN90
+Huawei,Huawei HJC-LX9
+Huawei,Huawei HLK-AL00
+Huawei,Huawei HLK-AL00A
+Huawei,Huawei HLK-AL10
+Huawei,Huawei HMA-AL00
+Huawei,Huawei HMA-L29
+Huawei,Huawei HMA-TL00
+Huawei,Huawei HRY-AL00
+Huawei,Huawei HRY-AL00A
+Huawei,Huawei HRY-AL00T
+Huawei,Huawei HRY-AL00TA
+Huawei,Huawei HRY-TL00
+Huawei,Huawei HW-01K
+Huawei,Huawei HWI-AL00
+Huawei,Huawei HWI-TL00
+Huawei,Huawei INE-AL00
+Huawei,Huawei INE-LX2
+Huawei,Huawei INE-TL00
+Huawei,Huawei JAD-AL00
+Huawei,Huawei JAD-AL50
+Huawei,Huawei JAD-AL80
+Huawei,Huawei JAD-LX9
+Huawei,Huawei JAT-AL00
+Huawei,Huawei JAT-TL00
+Huawei,Huawei JDN2-AL00
+Huawei,Huawei JDN2-AL50
+Huawei,Huawei JDN2-W09HN
+Huawei,Huawei JDY-AN00
+Huawei,Huawei JEF-AN00
+Huawei,Huawei JEF-AN20
+Huawei,Huawei JEF-NX9
+Huawei,Huawei JEF-TN00
+Huawei,Huawei JEF-TN20
+Huawei,Huawei JER-AN10
+Huawei,Huawei JER-AN20
+Huawei,Huawei JER-TN10
+Huawei,Huawei JKM-AL00
+Huawei,Huawei JKM-AL00A
+Huawei,Huawei JKM-AL00B
+Huawei,Huawei JKM-TL00
+Huawei,Huawei JLH-AN00
+Huawei,Huawei JLN-AL00
+Huawei,Huawei JLN-LX1
+Huawei,Huawei JNY-AL10
+Huawei,Huawei JNY-LX1
+Huawei,Huawei JNY-LX2
+Huawei,Huawei JSC-AL50
+Huawei,Huawei JSC-AN00
+Huawei,Huawei JSN-AL00
+Huawei,Huawei JSN-AL00A
+Huawei,Huawei JSN-L21
+Huawei,Huawei JSN-TL00
+Huawei,Huawei KKG-AN00
+Huawei,Huawei KKG-AN70
+Huawei,Huawei KNT-AL20
+Huawei,Huawei KOZ-AL00
+Huawei,Huawei KOZ-AL00CM
+Huawei,Huawei KOZ-AL40
+Huawei,Huawei KRJ-W09
+Huawei,Huawei KSA-AL10
+Huawei,Huawei LDN-AL00
+Huawei,Huawei LDN-AL10
+Huawei,Huawei LDN-AL20
+Huawei,Huawei LEM-AL00
+Huawei,Huawei LIO-AL00
+Huawei,Huawei LIO-AN00
+Huawei,Huawei LIO-AN00M
+Huawei,Huawei LIO-AN00P
+Huawei,Huawei LIO-L29
+Huawei,Huawei LIO-TL00
+Huawei,Huawei LLD-AL00
+Huawei,Huawei LLD-AL10
+Huawei,Huawei LLD-AL20
+Huawei,Huawei LLD-AL30
+Huawei,Huawei LLY-AN00
+Huawei,Huawei LNA-AL00
+Huawei,Huawei LND-AL30
+Huawei,Huawei LON-AL00
+Huawei,Huawei LRA-AL00
+Huawei,Huawei LSA-AN00
+Huawei,Huawei LYA-AL00
+Huawei,Huawei LYA-AL00P
+Huawei,Huawei LYA-AL10
+Huawei,Huawei LYA-L29
+Huawei,Huawei LYA-TL00
+Huawei,Huawei MAA-AN00
+Huawei,Huawei MAA-AN10
+Huawei,Huawei MAG-AN00
+Huawei,Huawei MAO-AL00
+Huawei,Huawei MAO-LX9N
+Huawei,Huawei MAR-AL00
+Huawei,Huawei MAR-LX2
+Huawei,Huawei MAR-LX2J
+Huawei,Huawei MAR-TL00
+Huawei,Huawei MED-AL00
+Huawei,Huawei MED-AL20
+Huawei,Huawei MED-LX9
+Huawei,Huawei MED-TL00
+Huawei,Huawei MGA-AL00
+Huawei,Huawei MGA-AL40
+Huawei,Huawei MGA-LX9
+Huawei,Huawei MGI-AN00
+Huawei,Huawei MHA-AL00
+Huawei,Huawei MHA-TL00
+Huawei,Huawei MLA-AL00
+Huawei,Huawei MLA-AL10
+Huawei,Huawei MLD-AL00
+Huawei,Huawei MLD-AL10
+Huawei,Huawei MNA-AL00
+Huawei,Huawei MNA-LX9
+Huawei,Huawei MOA-AL00
+Huawei,Huawei MOA-AL20
+Huawei,Huawei MOA-TL00
+Huawei,Huawei MRD-AL00
+Huawei,Huawei MRR-W29
+Huawei,Huawei MRX-AN19
+Huawei,Huawei MRX-W09
+Huawei,Huawei MT7-TL10
+Huawei,Huawei MXW-AN00
+Huawei,Huawei MXW-TN00
+Huawei,Huawei MYA-AL10
+Huawei,Huawei NAM-AL00
+Huawei,Huawei NCO-AL00
+Huawei,Huawei NEM-AL10
+Huawei,Huawei NEO-AL00
+Huawei,Huawei NEW-AN90
+Huawei,Huawei NOH-AL00
+Huawei,Huawei NOH-AL10
+Huawei,Huawei NOH-AN00
+Huawei,Huawei NOH-AN01
+Huawei,Huawei NOH-AN50
+Huawei,Huawei NOH-AN80
+Huawei,Huawei NOH-NX9
+Huawei,Huawei NOP-AN00
+Huawei,Huawei NTH-AN00
+Huawei,Huawei NTH-NX9
+Huawei,Huawei NTN-AN20
+Huawei,Huawei NXT-AL10
+Huawei,Huawei NZA-AL00
+Huawei,Huawei OCE-AL50
+Huawei,Huawei OCE-AN10
+Huawei,Huawei OCE-AN50
+Huawei,Huawei OXF-AN00
+Huawei,Huawei OXF-AN10
+Huawei,Huawei OXP-AN00
+Huawei,Huawei P60 PRO
+Huawei,Huawei P8MAX
+Huawei,Huawei PAL-AL00
+Huawei,Huawei PAR-AL00
+Huawei,Huawei PAR-TL00
+Huawei,Huawei PCE-W30
+Huawei,Huawei PCE-W40
+Huawei,Huawei PC-Hwmae
+Huawei,Huawei PCT-AL10
+Huawei,Huawei PCT-TL10
+Huawei,Huawei PGT-AN00
+Huawei,Huawei PGT-AN10
+Huawei,Huawei PGT-AN20
+Huawei,Huawei PIC-TL00
+Huawei,Huawei POT-AL00
+Huawei,Huawei POT-AL00A
+Huawei,Huawei POT-AL10
+Huawei,Huawei POT-TL00A
+Huawei,Huawei PPA-AL20
+Huawei,Huawei PPA-LX1
+Huawei,Huawei PRA-AL00
+Huawei,Huawei PRA-AL00X
+Huawei,Huawei PRA-TL10
+Huawei,Huawei PUC-Hwmae
+Huawei,Huawei REA-AN00
+Huawei,Huawei REA-NX9
+Huawei,Huawei REP-AN00
+Huawei,Huawei RKY-AN00
+Huawei,Huawei RKY-AN10
+Huawei,Huawei RKY-LX2
+Huawei,Huawei RMO-AN00
+Huawei,Huawei RNA-AN00
+Huawei,Huawei RNA-TN00
+Huawei,Huawei RNE-AL00
+Huawei,Huawei ROD-W09
+Huawei,Huawei RTE-AL00
+Huawei,Huawei RVL-AL09
+Huawei,Huawei S10-H
+Huawei,Huawei Scmr-W09
+Huawei,Huawei SEA
+Huawei,Huawei SEA-AL00
+Huawei,Huawei SEA-AL10
+Huawei,Huawei SHT-AL09
+Huawei,Huawei SLA-AL00
+Huawei,Huawei SNE-AL00
+Huawei,Huawei SPN-AL00
+Huawei,Huawei STF-AL10
+Huawei,Huawei STG-AL00
+Huawei,Huawei STK-AL00
+Huawei,Huawei STK-TL00
+Huawei,Huawei TAH-AN00M
+Huawei,Huawei TAS-AL00
+Huawei,Huawei TAS-AN00
+Huawei,Huawei TEL-AN00
+Huawei,Huawei TEL-AN00A
+Huawei,Huawei TEL-AN10
+Huawei,Huawei TEL-TN00
+Huawei,Huawei TET-AL00
+Huawei,Huawei TET-AN00
+Huawei,Huawei TET-AN10
+Huawei,Huawei TET-AN50
+Huawei,Huawei TFY-AN00
+Huawei,Huawei TFY-AN40
+Huawei,Huawei TFY-LX2
+Huawei,Huawei TIT-AL00
+Huawei,Huawei TNA-AN00
+Huawei,Huawei TNA-TN00
+Huawei,Huawei TNN-AN00
+Huawei,Huawei Tnnh-AN00
+Huawei,Huawei TNY-AL00
+Huawei,Huawei TNY-TL00
+Huawei,Huawei TRT-AL00A
+Huawei,Huawei TRT-TL10A
+Huawei,Huawei VCA-AN00
+Huawei,Huawei VCE-AL00
+Huawei,Huawei VCE-TL00
+Huawei,Huawei VER-AN00
+Huawei,Huawei VER-AN10
+Huawei,Huawei VIE-AL10
+Huawei,Huawei VKY-AL00
+Huawei,Huawei VNE-AN00
+Huawei,Huawei VNE-AN40
+Huawei,Huawei VNE-N41
+Huawei,Huawei VOG-AL00
+Huawei,Huawei VOG-AL10
+Huawei,Huawei VOG-L29
+Huawei,Huawei VOG-TL00
+Huawei,Huawei VRD-AL09
+Huawei,Huawei VRD-AL10
+Huawei,Huawei VTR-AL00
+Huawei,Huawei VTR-TL00
+Huawei,Huawei WAS-AL00
+Huawei,Huawei WDY-AN00
+Huawei,Huawei Wgrr-W09
+Huawei,Huawei WGR-W09
+Huawei,Huawei WKG-AN00
+Huawei,Huawei WKG-LX9
+Huawei,Huawei WKG-TN00
+Huawei,Huawei WLZ-AL10
+Huawei,Huawei WLZ-AN00
+Huawei,Huawei YAL-AL00
+Huawei,Huawei YAL-AL10
+Huawei,Huawei YAL-AL50
+Huawei,Huawei YAL-L21
+Huawei,Huawei YOK-AN10
+Huawei,JAD-AL00
+Huawei,JEF-AN20
+Huawei,LIO-AL00
+Huawei,LIO-AN00
+Huawei,LIO-AN00P
+Huawei,MAR-AL00
+Huawei,MCNP40PRO
+Huawei,NAM-AL00
+Huawei,NOH-AN00
+Huawei,NOH-AN01
+Huawei,NOP-AN00
+Huawei,OCE-AN10
+Huawei,P40 V10
+Huawei,P60PRO
+Huawei,PAL-AL00
+Huawei,TAS-AN00
+Huawei,TET-AN00
+Huawei,TET-AN50
+Huawei,TNA-AN00
+Huawei,VOG-AL00
+Huawei,VOG-AL10
+I13,I13 PRO
+I14,I14 PRO MAX
+Infinix,Infinix X6836
+Infinix,Infinix X687B
+IVO,IVO X9S
+Iwrist,Iwrist I11
+J3,J3 PRO
+Kvkt,Kvkt A01
+L20,L20 (V20)
+Ldox,Ldox 2129
+Ldxa,Ldxa 2022
+LE,LE X625
+lebest,L202109
+lebest,L202302
+lebest,L202303
+Lenovo,Lenovo Desktop
+Lenovo,Lenovo L38041
+Lenovo,Lenovo L38111
+Lenovo,Lenovo L58091
+Lenovo,Lenovo L70081
+Lenovo,Lenovo L71061
+Lenovo,Lenovo L71091
+Lenovo,Lenovo L78011
+Lenovo,Lenovo L78051
+Lenovo,Lenovo L79031
+Lenovo,Lenovo TB128FU
+Lenovo,Lenovo TB138FC
+Lenovo,Lenovo TB320FC
+Lenovo,Lenovo TB371FC
+Lenovo,Lenovo TB-9707F
+Lenovo,Lenovo TB-J606F
+Lenovo,Lenovo TB-J607F
+Lenovo,Lenovo TB-J6C6F
+Lenovo,Lenovo TB-J716F
+lenovo,S90
+Letv,Letv L6B
+Letv,Letv L8
+LFT,LFT AN00
+LG,LG E-AN00
+LG,LG E-AN10
+LG,LG E-AN20
+LG,LG LM-G710N
+LG,LG LM-G820N
+LG,LG LM-G900
+LG,LG LM-K200
+LG,LG LM-V600
+LG,LG N-AN00
+M1,M1 E
+M6,M6 Note
+M60,M60 PRO
+Medion,Medion P108
+Medion,Medion X101
+meizu,16S
+meizu,16T
+meizu,16TH
+meizu,M1852
+meizu,M2461
+meizu,M636
+meizu,MBLU10
+Meizu,Meizu 16XS
+Meizu,Meizu 17
+Meizu,Meizu 17 PRO
+Meizu,Meizu 18
+Meizu,Meizu 18 PRO
+Meizu,Meizu 18S
+Meizu,Meizu 18S PRO
+Meizu,Meizu 18X
+Meizu,Meizu 20
+Meizu,Meizu 20 INF
+Meizu,Meizu 20 PRO
+Meizu,Meizu 21
+Meizu,Meizu M3
+Meizu,Meizu M3 Note
+Meizu,Meizu MZ-TYH212U
+Meizu,Meizu S6
+Meizu,PRO 7-H
+MGZ,MGZ BD00
+MI9,MI9 PRO 5G
+Microsoft,Microsoft BingBot
+MIZ,MIZ BD00
+MNT,MNT BD00
+Motorola,Motorola Moto G(50)
+Motorola,Motorola Moto G53J 5G
+Motorola,Motorola ONE Vision
+Motorola,Motorola XT2071-4
+Motorola,Motorola XT2125-4
+Motorola,Motorola XT2137-2
+Motorola,Motorola XT2153-1
+Motorola,Motorola XT2171-3
+Motorola,Motorola XT2175-2
+Motorola,Motorola XT2201-2
+Motorola,Motorola XT2225-2
+Motorola,Motorola XT2241-1
+Motorola,Motorola XT2243-2
+Motorola,Motorola XT2251-1
+Motorola,Motorola XT2301-5
+Motorola,Motorola XT2321-2
+Motorola,Motorola XT2323-3
+Motorola,Motorola XT2335-3
+Motorola,Motorola XT2343-3
+Motorola,Motorola XT2401-2
+Mpman,Mpman MP1710
+Mpman,Mpman MP1718
+MRK,MRK BD00
+MV,MV IDP5004-332
+NAT,NAT TN70
+NB2022,NB2022 05C
+NB2022,NB2022 06L
+NCO,NCO AL00
+Newman,NM2020808
+Newman,NW2023111
+Nokia,G50
+Nokia,M70
+Nokia,Nokia 7 Plus
+Nokia,Nokia X7
+Nubia,NX563J
+Nubia,NX627J
+Nubia,NX629J
+Nubia,NX651J
+Nubia,NX659J
+Nubia,NX666J
+Nubia,NX667J
+Nubia,NX669J
+Nubia,NX679J
+Nubia,NX679S
+Nubia,NX701J
+Nubia,NX702J
+Nubia,NX709J
+Nubia,NX709S
+Nubia,NX711J
+Nubia,NX712J
+Nubia,NX713J
+Nubia,NX721J
+Nubia,NX729J
+Nubia,NX769J
+Oneplus,GM1900
+Oneplus,GM1910
+Oneplus,GM1917
+Oneplus,HD1900
+Oneplus,HD1910
+Oneplus,IN2010
+Oneplus,IN2020
+Oneplus,KB2000
+oneplus,LE2100
+oneplus,LE2101
+oneplus,LE2110
+oneplus,LE2120
+Oneplus,MT2110
+Oneplus,NE2210
+Oneplus,Oneplus 7
+Oneplus,Oneplus 8PRO
+Oneplus,Oneplus A3000
+Oneplus,Oneplus A3010
+Oneplus,Oneplus A5000
+Oneplus,Oneplus A5010
+Oneplus,Oneplus A6000
+Oneplus,Oneplus A6003
+Oneplus,Oneplus A6010
+Oneplus,Oneplus Onefive F5
+Oppo,A7
+Oppo,OPD2101
+Oppo,OPD2102
+Oppo,OPD2301
+Oppo,Oppo A33
+Oppo,Oppo A37M
+Oppo,Oppo A37T
+Oppo,Oppo A57
+Oppo,Oppo A57T
+Oppo,Oppo A59M
+Oppo,Oppo A59S
+Oppo,Oppo A73
+Oppo,Oppo A77
+Oppo,Oppo A77T
+Oppo,Oppo A79KT
+Oppo,Oppo A83
+Oppo,Oppo A83T
+Oppo,Oppo CPH1871
+Oppo,Oppo CPH1907
+Oppo,Oppo CPH1911
+Oppo,Oppo CPH1937
+Oppo,Oppo CPH1941
+Oppo,Oppo CPH1943
+Oppo,Oppo CPH1969
+Oppo,Oppo CPH2009
+Oppo,Oppo CPH2021
+Oppo,Oppo CPH2025
+Oppo,Oppo CPH2036
+Oppo,Oppo CPH2059
+Oppo,Oppo CPH2089
+Oppo,Oppo CPH2109
+Oppo,Oppo CPH2127
+Oppo,Oppo CPH2145
+Oppo,Oppo CPH2173
+Oppo,Oppo CPH2211
+Oppo,Oppo CPH2217
+Oppo,Oppo CPH2237
+Oppo,Oppo CPH2293
+Oppo,Oppo CPH2305
+Oppo,Oppo CPH2325
+Oppo,Oppo CPH2333
+Oppo,Oppo CPH2457
+Oppo,Oppo CPH2473
+Oppo,Oppo CPH2499
+Oppo,Oppo R11
+Oppo,Oppo R11 Plus
+Oppo,Oppo R11 Plusk
+Oppo,Oppo R11 Pluskt
+Oppo,Oppo R11S
+Oppo,Oppo R11S Plus
+Oppo,Oppo R11S Plust
+Oppo,Oppo R11ST
+Oppo,Oppo R11T
+Oppo,Oppo R7SPLUS
+Oppo,Oppo R9 Plusm A
+Oppo,Oppo R9 Plustm A
+Oppo,Oppo R9M
+Oppo,Oppo R9S
+Oppo,Oppo R9S Plus
+Oppo,Oppo R9SK
+Oppo,Oppo R9ST
+Oppo,Oppo R9TM
+Oppo,P13A
+Oppo,P381
+Oppo,P61
+Oppo,P752
+Oppo,P80PRO
+Oppo,PA2170
+Oppo,PA2353
+Oppo,PA2373
+Oppo,PAAM00
+Oppo,PAAT00
+Oppo,PACM00
+Oppo,PACT00
+Oppo,PADM00
+Oppo,PADT00
+Oppo,PAFM00
+Oppo,PAHM00
+Oppo,PBAM00
+Oppo,PBAT00
+Oppo,PBBM00
+Oppo,PBBM30
+Oppo,PBBT00
+Oppo,PBBT30
+Oppo,PBCM10
+Oppo,PBCM30
+Oppo,PBCT10
+Oppo,PBDM00
+Oppo,PBDT00
+Oppo,PBEM00
+Oppo,PBET00
+Oppo,PBFM00
+Oppo,PBFT00
+Oppo,PCAM00
+Oppo,PCAM10
+Oppo,PCAT00
+Oppo,PCAT10
+Oppo,PCCM00
+Oppo,PCDM00
+Oppo,PCDM10
+Oppo,PCDT10
+Oppo,PCEM00
+Oppo,PCET00
+Oppo,PCGM00
+Oppo,PCHM00
+Oppo,PCHM10
+Oppo,PCHM30
+Oppo,PCKM00
+Oppo,PCKM80
+Oppo,PCLM10
+Oppo,PCLM50
+Oppo,PCNM00
+Oppo,PCPM00
+Oppo,PCRM00
+Oppo,PCRT01
+Oppo,PDAM10
+Oppo,PDAT10
+Oppo,PDBM00
+Oppo,PDCM00
+Oppo,PDEM10
+Oppo,PDEM30
+Oppo,PDET10
+Oppo,PDHM00
+Oppo,PDKM00
+Oppo,PDKT00
+Oppo,PDNM00
+Oppo,PDNT00
+Oppo,PDPM00
+Oppo,PDPT00
+Oppo,PDRM00
+Oppo,PDSM00
+Oppo,PDST00
+Oppo,PDVM00
+Oppo,PDYM10
+Oppo,PDYM20
+Oppo,PDYT20
+Oppo,PEAM00
+Oppo,PEAT00
+Oppo,PECM20
+Oppo,PECM30
+Oppo,PECT30
+Oppo,PEDM00
+Oppo,PEEM00
+Oppo,PEFM00
+Oppo,PEGM00
+Oppo,PEGM10
+Oppo,PEGT00
+Oppo,PEGT10
+Oppo,PEHM00
+Oppo,PEHT00
+Oppo,PELM00
+Oppo,PEMM00
+Oppo,PEMM20
+Oppo,PEMT00
+Oppo,PEMT20
+Oppo,PENM00
+Oppo,PEPM00
+Oppo,PEQM00
+Oppo,PERM00
+Oppo,PERM10
+Oppo,PESM10
+Oppo,PEUM00
+Oppo,PEXM00
+Oppo,PEYM00
+Oppo,PFCM00
+Oppo,PFDM00
+Oppo,PFEM10
+Oppo,PFFM10
+Oppo,PFFM20
+Oppo,PFGM00
+Oppo,PFJM10
+Oppo,PFTM10
+Oppo,PFTM20
+Oppo,PFUM10
+Oppo,PFVM10
+Oppo,PFZM10
+Oppo,PGAM10
+Oppo,PGBM10
+Oppo,PGCM10
+Oppo,PGEM10
+Oppo,PGFM10
+Oppo,PGGM10
+Oppo,PGIM10
+Oppo,PGJM10
+Oppo,PGKM10
+Oppo,PGP110
+Oppo,PGT110
+Oppo,PGU110
+Oppo,PGW110
+Oppo,PGX110
+Oppo,PGZ110
+Oppo,PHA120
+Oppo,PHB110
+Oppo,PHF110
+Oppo,PHJ110
+Oppo,PHK110
+Oppo,PHM110
+Oppo,PHN110
+Oppo,PHP110
+Oppo,PHQ110
+Oppo,PHS110
+Oppo,PHT110
+Oppo,PHU110
+Oppo,PHV110
+Oppo,PHW110
+Oppo,PHY110
+Oppo,PHZ110
+Oppo,PJA110
+Oppo,PJB110
+Oppo,PJC110
+Oppo,PJD110
+Oppo,PJE110
+Oppo,PJF110
+Oppo,PJG110
+Oppo,PJH110
+Oppo,PJJ110
+Oppo,PJR110
+Oppo,PJS110
+Oppo,PJU110
+Oppo,PJV110
+Oppo,PJW110
+Oppo,PJY110
+OPPO,S29
+oukitel,WP15
+oysin,OY2023018
+PhantomJs,PhantomJs
+Philips,Philips S6201
+Philips,Philips S6505
+Philips,Philips S702
+Publish,Publish Website Wxwork
+Readboy,Readboy G500X
+Realme,RMX1851
+Realme,RMX1901
+Realme,RMX1931
+Realme,RMX1971
+Realme,RMX1991
+Realme,RMX2051
+Realme,RMX2071
+Realme,RMX2072
+Realme,RMX2111
+Realme,RMX2117
+Realme,RMX2121
+Realme,RMX2142
+Realme,RMX2173
+Realme,RMX2176
+Realme,RMX2200
+Realme,RMX2201
+Realme,RMX2202
+Realme,RMX2205
+Realme,RMX3031
+Realme,RMX3041
+Realme,RMX3042
+Realme,RMX3043
+Realme,RMX3092
+Realme,RMX3093
+Realme,RMX3115
+Realme,RMX3121
+Realme,RMX3122
+Realme,RMX3125
+Realme,RMX3142
+Realme,RMX3161
+Realme,RMX3300
+Realme,RMX3310
+Realme,RMX3350
+Realme,RMX3357
+Realme,RMX3361
+Realme,RMX3366
+Realme,RMX3370
+Realme,RMX3372
+Realme,RMX3461
+Realme,RMX3462
+Realme,RMX3475
+Realme,RMX3478
+Realme,RMX3551
+Realme,RMX3560
+Realme,RMX3562
+Realme,RMX3571
+Realme,RMX3574
+Realme,RMX3576
+Realme,RMX3610
+Realme,RMX3611
+Realme,RMX3615
+Realme,RMX3617
+Realme,RMX3618
+Realme,RMX3619
+Realme,RMX3663
+Realme,RMX3687
+Realme,RMX3700
+Realme,RMX3706
+Realme,RMX3708
+Realme,RMX3740
+Realme,RMX3751
+Realme,RMX3770
+Realme,RMX3781
+Realme,RMX3820
+Realme,RMX3823
+Realme,RMX3850
+Realme,RMX3888
+Redmi,20200808A1
+Redmi,20220728MT
+Redmi,20221121
+Redmi,20221212A
+Redmi,20230305MT
+Redmi,20280666CL
+Redmi,20280999CL
+Redmi,21051182C
+Redmi,2107119DC
+Redmi,21091116AC
+Redmi,21091116C
+Redmi,21091116UC
+Redmi,21091116UG
+Redmi,2109119BC
+Redmi,2109119DG
+Redmi,21121119SC
+Redmi,21121210C
+Redmi,2112123AC
+Redmi,2201116SC
+Redmi,2201116SG
+Redmi,2201116TG
+Redmi,2201117PG
+Redmi,2201117SG
+Redmi,2201117TG
+Redmi,22011211C
+Redmi,22021211RC
+Redmi,22021211RG
+Redmi,220233L2C
+Redmi,22041211AC
+Redmi,22041216C
+Redmi,22041216UC
+Redmi,22041219C
+Redmi,22061218C
+Redmi,2206122SC
+Redmi,2206123SC
+Redmi,2207122MC
+Redmi,220733SFG
+Redmi,22081212C
+Redmi,22081281AC
+Redmi,22081283C
+Redmi,2209129SC
+Redmi,22095RA98C
+Redmi,22101316C
+Redmi,22101316UC
+Redmi,22101316UCP
+Redmi,22101316UG
+Redmi,22101317C
+Redmi,22101320C
+Redmi,22101320G
+Redmi,22120RN86C
+Redmi,22120RN86G
+Redmi,22122RK93C
+Redmi,22127RK46C
+Redmi,23013PC75G
+Redmi,23013RK75C
+Redmi,2303CRA44A
+Redmi,23043RP34C
+Redmi,23046PNC9C
+Redmi,23046RP50C
+Redmi,23049PCD8G
+Redmi,23049RAD8C
+Redmi,2304FPN6DC
+Redmi,2304FPN6DG
+Redmi,23054RA19C
+Redmi,23073RPBFC
+Redmi,23076RA4BC
+Redmi,23077RABDC
+Redmi,23078PND5G
+Redmi,23078RKD5C
+Redmi,2308CPXD0C
+Redmi,23090RA98C
+Redmi,23106RN0DA
+Redmi,23113RKC6C
+Redmi,23116PN5BC
+Redmi,23117RK66C
+Redmi,2311DRK48C
+Redmi,2311FRAFDC
+Redmi,23124RN87C
+Redmi,23127PN0CC
+Redmi,2312CRAD3C
+Redmi,2312DRA50C
+Redmi,2312DRAABC
+Redmi,24018RPACC
+Redmi,24031PN0DC
+Redmi,24053PY09C
+Redmi,24069RA21C
+Redmi,2406ERN9CC
+RK3328,RK3328 BOX
+S20A,S20A (P90)
+Samsung,I9000S
+Samsung,Samsung Android Mobile
+Samsung,Samsung Galaxy
+Samsung,Samsung SM-A035F
+Samsung,Samsung SM-A105F
+Samsung,Samsung SM-A125N
+Samsung,Samsung SM-A145F
+Samsung,Samsung SM-A146P
+Samsung,Samsung SM-A205S
+Samsung,Samsung SM-A2360
+Samsung,Samsung SM-A3050
+Samsung,Samsung SM-A315G
+Samsung,Samsung SM-A336E
+Samsung,Samsung SM-A426N
+Samsung,Samsung SM-A5070
+Samsung,Samsung SM-A515F
+Samsung,Samsung SM-A5160
+Samsung,Samsung SM-A525F
+Samsung,Samsung SM-A5260
+Samsung,Samsung SM-A5360
+Samsung,Samsung SM-A5460
+Samsung,Samsung SM-A556E
+Samsung,Samsung SM-A6050
+Samsung,Samsung SM-A6060
+Samsung,Samsung SM-A7050
+Samsung,Samsung SM-A7070
+Samsung,Samsung SM-A715F
+Samsung,Samsung SM-A7160
+Samsung,Samsung SM-A725F
+Samsung,Samsung SM-A730F
+Samsung,Samsung SM-A826S
+Samsung,Samsung SM-A9000
+Samsung,Samsung SM-A9080
+Samsung,Samsung SM-A908N
+Samsung,Samsung SM-A9100
+Samsung,Samsung SM-A9200
+Samsung,Samsung SM-C7000
+Samsung,Samsung SM-C9000
+Samsung,Samsung SM-E236B
+Samsung,Samsung SM-E5260
+Samsung,Samsung SM-F700N
+Samsung,Samsung SM-F7070
+Samsung,Samsung SM-F707N
+Samsung,Samsung SM-F7110
+Samsung,Samsung SM-F711N
+Samsung,Samsung SM-F711U
+Samsung,Samsung SM-F711W
+Samsung,Samsung SM-F7210
+Samsung,Samsung SM-F721N
+Samsung,Samsung SM-F721U
+Samsung,Samsung SM-F7310
+Samsung,Samsung SM-F731N
+Samsung,Samsung SM-F9000
+Samsung,Samsung SM-F900U1
+Samsung,Samsung SM-F9160
+Samsung,Samsung SM-F916N
+Samsung,Samsung SM-F916U
+Samsung,Samsung SM-F916U1
+Samsung,Samsung SM-F9260
+Samsung,Samsung SM-F926N
+Samsung,Samsung SM-F926U
+Samsung,Samsung SM-F926U1
+Samsung,Samsung SM-F926W
+Samsung,Samsung SM-F9360
+Samsung,Samsung SM-F936B
+Samsung,Samsung SM-F936N
+Samsung,Samsung SM-F936U
+Samsung,Samsung SM-F936U1
+Samsung,Samsung SM-F9460
+Samsung,Samsung SM-F946N
+Samsung,Samsung SM-G3568V
+Samsung,Samsung SM-G6200
+Samsung,Samsung SM-G7810
+Samsung,Samsung SM-G781U1
+Samsung,Samsung SM-G8750
+Samsung,Samsung SM-G8850
+Samsung,Samsung SM-G8870
+Samsung,Samsung SM-G900P
+Samsung,Samsung SM-G9280
+Samsung,Samsung SM-G930V
+Samsung,Samsung SM-G9350
+Samsung,Samsung SM-G9500
+Samsung,Samsung SM-G9508
+Samsung,Samsung SM-G9550
+Samsung,Samsung SM-G955U
+Samsung,Samsung SM-G9600
+Samsung,Samsung SM-G960U
+Samsung,Samsung SM-G9650
+Samsung,Samsung SM-G965F
+Samsung,Samsung SM-G965N
+Samsung,Samsung SM-G965U
+Samsung,Samsung SM-G970F
+Samsung,Samsung SM-G9730
+Samsung,Samsung SM-G973U
+Samsung,Samsung SM-G973U1
+Samsung,Samsung SM-G9750
+Samsung,Samsung SM-G975N
+Samsung,Samsung SM-G975U
+Samsung,Samsung SM-G975U1
+Samsung,Samsung SM-G977B
+Samsung,Samsung SM-G977N
+Samsung,Samsung SM-G9810
+Samsung,Samsung SM-G981U
+Samsung,Samsung SM-G981U1
+Samsung,Samsung SM-G981V
+Samsung,Samsung SM-G9860
+Samsung,Samsung SM-G986N
+Samsung,Samsung SM-G986U
+Samsung,Samsung SM-G986U1
+Samsung,Samsung SM-G9880
+Samsung,Samsung SM-G988B
+Samsung,Samsung SM-G988U
+Samsung,Samsung SM-G9900
+Samsung,Samsung SM-G990B
+Samsung,Samsung SM-G990E
+Samsung,Samsung SM-G9910
+Samsung,Samsung SM-G991B
+Samsung,Samsung SM-G991N
+Samsung,Samsung SM-G991Q
+Samsung,Samsung SM-G9960
+Samsung,Samsung SM-G9980
+Samsung,Samsung SM-G998N
+Samsung,Samsung SM-G998U
+Samsung,Samsung SM-G998U1
+Samsung,Samsung SM-J5008
+Samsung,Samsung SM-M236L
+Samsung,Samsung SM-M3070
+Samsung,Samsung SM-M307F
+Samsung,Samsung SM-M307FN
+Samsung,Samsung SM-M336BU
+Samsung,Samsung SM-N9500
+Samsung,Samsung SM-N9508
+Samsung,Samsung SM-N950N
+Samsung,Samsung SM-N9600
+Samsung,Samsung SM-N960F
+Samsung,Samsung SM-N960U
+Samsung,Samsung SM-N960W
+Samsung,Samsung SM-N9700
+Samsung,Samsung SM-N970F
+Samsung,Samsung SM-N970U1
+Samsung,Samsung SM-N971N
+Samsung,Samsung SM-N975U
+Samsung,Samsung SM-N975U1
+Samsung,Samsung SM-N9760
+Samsung,Samsung SM-N976B
+Samsung,Samsung SM-N976N
+Samsung,Samsung SM-N9810
+Samsung,Samsung SM-N981N
+Samsung,Samsung SM-N981U
+Samsung,Samsung SM-N9860
+Samsung,Samsung SM-N986B
+Samsung,Samsung SM-N986N
+Samsung,Samsung SM-N986U
+Samsung,Samsung SM-N986U1
+Samsung,Samsung SM-P615N
+Samsung,Samsung SM-S7110
+Samsung,Samsung SM-S711B
+Samsung,Samsung SM-S9010
+Samsung,Samsung SM-S901E
+Samsung,Samsung SM-S901U1
+Samsung,Samsung SM-S9060
+Samsung,Samsung SM-S9080
+Samsung,Samsung SM-S908B
+Samsung,Samsung SM-S908E
+Samsung,Samsung SM-S908N
+Samsung,Samsung SM-S9110
+Samsung,Samsung SM-S911B
+Samsung,Samsung SM-S911N
+Samsung,Samsung SM-S9160
+Samsung,Samsung SM-S916B
+Samsung,Samsung SM-S9180
+Samsung,Samsung SM-S918B
+Samsung,Samsung SM-S918U1
+Samsung,Samsung SM-S9260
+Samsung,Samsung SM-S9280
+Samsung,Samsung SM-S928B
+Samsung,Samsung SM-S928N
+Samsung,Samsung SM-W2018
+Samsung,Samsung SM-W2019
+Samsung,Samsung SM-W2020
+Samsung,Samsung SM-W2021
+Samsung,Samsung SM-W2022
+Samsung,Samsung SM-W7023
+Samsung,Samsung SM-W7024
+Samsung,Samsung SM-W9023
+Samsung,Samsung SM-W9024
+Samsung,SC2022707
+Samsung,SM-F7110
+Samsung,SM-F7210
+Samsung,SM-F9360
+Samsung,SM-F936B
+SandBox,SandBox V2.7
+SandBox,SandBox V2.9
+Shark,Shark KLE-A0
+Shark,Shark KSR-A0
+Shark,Shark Ktus-A0
+Shark,Shark MBU-A0
+Shark,Shark PAR-A0
+Shark,Shark PRS-A0
+SKR,SKR A0
+SKW,SKW A0
+smartisan,DE106
+smartisan,DE30
+smartisan,DT1901A
+smartisan,DT1902A
+smartisan,OD103
+smartisan,OE106
+smartisan,OS105
+Sony,J9110
+Sony,Sony E66
+Sony,Sony F810
+Sony,Sony SO-03L
+Sony,Sony SOV33
+Sony,Sony XQ-AT72
+Sony,Sony XQ-BC72
+Sony,Sony XQ-BE72
+Sony,Sony XQ-CQ72
+Sony,Sony XQ-CT72
+Sony,Sony XQ-DQ72
+Standard,Standard PC (Q35 + ICH9, 2009)
+subor,KX22
+SUP,SUP BD00
+T50,T50 EEA
+T7,T7 5G10
+TAB,TAB 10
+Tank,Tank 01
+Tank,Tank 3
+TDT,TDT MA01
+teclast,TLA001
+Tecno,Tecno CH9
+Tecno,Tecno CI8
+Tecno,Tecno KG6
+Tecno,Tecno KI5K
+Tecno,Tecno KI7
+Tecno,Tecno LD7
+tianyi,TY1608
+TK,TK Watch
+Toutiao,Toutiao Bytespider
+Trinket,Trinket FOR ARM64
+U-magic,VP001
+U-magic,VP003
+U-magic,VP004
+U-magic,VP005
+Unihertz?,TANK2
+Unsupported,Unsupported MI Cancro
+Vetas,Vetas V9
+viipoo,VI20220819
+Vivo,IPA2375
+Vivo,IPA2451
+Vivo,IPLAY40
+Vivo,S12
+Vivo,V1730EA
+Vivo,V1731CA
+Vivo,V1732A
+Vivo,V1732T
+Vivo,V1809A
+Vivo,V1809T
+Vivo,V1813A
+Vivo,V1813BA
+Vivo,V1813BT
+Vivo,V1813T
+Vivo,V1814A
+Vivo,V1814T
+Vivo,V1816A
+Vivo,V1816T
+Vivo,V1818A
+Vivo,V1818CA
+Vivo,V1818CT
+Vivo,V1818T
+Vivo,V1821A
+Vivo,V1824A
+Vivo,V1824BA
+Vivo,V1829A
+Vivo,V1829T
+Vivo,V1831A
+Vivo,V1831T
+Vivo,V1832A
+Vivo,V1832T
+Vivo,V1836A
+Vivo,V1838A
+Vivo,V1838T
+Vivo,V1901A
+Vivo,V1901T
+Vivo,V1911A
+Vivo,V1913A
+Vivo,V1913T
+Vivo,V1914A
+Vivo,V1916A
+Vivo,V1921A
+Vivo,V1922A
+Vivo,V1923A
+Vivo,V1924A
+Vivo,V1928A
+Vivo,V1930A
+Vivo,V1932A
+Vivo,V1934A
+Vivo,V1936A
+Vivo,V1936AL
+Vivo,V1938CT
+Vivo,V1938T
+Vivo,V1941A
+Vivo,V1945A
+Vivo,V1950A
+Vivo,V1955A
+Vivo,V1962A
+Vivo,V1963A
+Vivo,V1965A
+Vivo,V1981A
+Vivo,V1986A
+Vivo,V1990A
+Vivo,V2001A
+Vivo,V2002A
+Vivo,V2005A
+Vivo,V2009A
+Vivo,V2011A
+Vivo,V2012A
+Vivo,V2020A
+Vivo,V2020CA
+Vivo,V2023A
+Vivo,V2023EA
+Vivo,V2024A
+Vivo,V2025A
+Vivo,V2029
+Vivo,V2031A
+Vivo,V2031EA
+Vivo,V2034A
+Vivo,V2036A
+Vivo,V2045A
+Vivo,V2046
+Vivo,V2046A
+Vivo,V2047A
+Vivo,V2048A
+Vivo,V2049A
+Vivo,V2054A
+Vivo,V2055A
+Vivo,V2056A
+Vivo,V2057A
+Vivo,V2059A
+Vivo,V2061A
+Vivo,V2065A
+Vivo,V2066A
+Vivo,V2066BA
+Vivo,V2068A
+Vivo,V2069A
+Vivo,V2069BA
+Vivo,V2072A
+Vivo,V2073A
+Vivo,V2080A
+Vivo,V2085A
+Vivo,V2099A
+Vivo,V2102A
+Vivo,V2106A
+Vivo,V2109
+Vivo,V2111
+Vivo,V2111A
+Vivo,V2115A
+Vivo,V2116
+Vivo,V2118A
+Vivo,V2121A
+Vivo,V2123A
+Vivo,V2124
+Vivo,V2126
+Vivo,V2130A
+Vivo,V2131A
+Vivo,V2132A
+Vivo,V2133A
+Vivo,V2134A
+Vivo,V2136A
+Vivo,V2136GA
+Vivo,V2141A
+Vivo,V2143A
+Vivo,V2144
+Vivo,V2145
+Vivo,V2145A
+Vivo,V2148A
+Vivo,V2154A
+Vivo,V2156A
+Vivo,V2156FA
+Vivo,V2157A
+Vivo,V2158A
+Vivo,V2162A
+Vivo,V2163A
+Vivo,V2164A
+Vivo,V2164KA
+Vivo,V2164PA
+Vivo,V2165A
+Vivo,V2166A
+Vivo,V2166BA
+Vivo,V2168A
+Vivo,V2170A
+Vivo,V2171A
+Vivo,V2172A
+Vivo,V2178A
+Vivo,V2180A
+Vivo,V2180GA
+Vivo,V2183A
+Vivo,V2185A
+Vivo,V2188A
+Vivo,V2190A
+Vivo,V2196A
+Vivo,V2197A
+Vivo,V2199A
+Vivo,V2199GA
+Vivo,V2203A
+Vivo,V2207A
+Vivo,V2217A
+Vivo,V2218A
+Vivo,V2219
+Vivo,V2219A
+Vivo,V2220A
+Vivo,V2227A
+Vivo,V2229A
+Vivo,V2230A
+Vivo,V2230EA
+Vivo,V2231A
+Vivo,V2232A
+Vivo,V2236A
+Vivo,V2237
+Vivo,V2238A
+Vivo,V2239A
+Vivo,V2241A
+Vivo,V2241HA
+Vivo,V2242A
+Vivo,V2243A
+Vivo,V2244A
+Vivo,V2245A
+Vivo,V2246
+Vivo,V2248
+Vivo,V2254A
+Vivo,V2256A
+Vivo,V2266A
+Vivo,V2270A
+Vivo,V2271A
+Vivo,V2272A
+Vivo,V2278A
+Vivo,V2279A
+Vivo,V2282A
+Vivo,V2283A
+Vivo,V2284A
+Vivo,V2285A
+Vivo,V2301A
+Vivo,V2302A
+Vivo,V2303A
+Vivo,V2304A
+Vivo,V2307A
+Vivo,V2309A
+Vivo,V2312A
+Vivo,V2312BA
+Vivo,V2313A
+Vivo,V2314A
+Vivo,V2314DA
+Vivo,V2317A
+Vivo,V2318A
+Vivo,V2323A
+Vivo,V2324A
+Vivo,V2324HA
+Vivo,V2329A
+Vivo,V2334A
+Vivo,V2337A
+Vivo,V2338A
+Vivo,V2339A
+Vivo,V2343A
+Vivo,V2344A
+Vivo,V2352A
+Vivo,V2353A
+Vivo,V2354A
+Vivo,V2359A
+Vivo,V2361A
+Vivo,V2361GA
+Vivo,V2362A
+Vivo,V2364A
+Vivo,Vivo 1920
+Vivo,Vivo NEX
+Vivo,Vivo NEX A
+Vivo,Vivo NEX S
+Vivo,Vivo V1824A
+Vivo,Vivo V1936A
+Vivo,Vivo V1950A
+Vivo,Vivo V1981A
+Vivo,Vivo V2012A
+Vivo,Vivo V2023A
+Vivo,Vivo V2031EA
+Vivo,Vivo V2046A
+Vivo,Vivo V2055A
+Vivo,Vivo V2065A
+Vivo,Vivo V2115A
+Vivo,Vivo V2121A
+Vivo,Vivo V2130A
+Vivo,Vivo V2136A
+Vivo,Vivo V2148A
+Vivo,Vivo V2171A
+Vivo,Vivo V2203A
+Vivo,Vivo V2207A
+Vivo,Vivo V2219A
+Vivo,Vivo V2227A
+Vivo,Vivo V2238A
+Vivo,Vivo V2270A
+Vivo,Vivo V2278A
+Vivo,Vivo V2283A
+Vivo,Vivo V2284A
+Vivo,Vivo V2324A
+Vivo,Vivo V3MAX L
+Vivo,Vivo X20
+Vivo,Vivo X20A
+Vivo,Vivo X20PLUS A
+Vivo,Vivo X20PLUS UD
+Vivo,Vivo X21
+Vivo,Vivo X21A
+Vivo,Vivo X21I
+Vivo,Vivo X21I A
+Vivo,Vivo X21UD A
+Vivo,Vivo X6S A
+Vivo,Vivo X7
+Vivo,Vivo X7PLUS
+Vivo,Vivo X9
+Vivo,Vivo X9I
+Vivo,Vivo X9L
+Vivo,Vivo X9PLUS
+Vivo,Vivo X9PLUS L
+Vivo,Vivo X9S
+Vivo,Vivo X9S L
+Vivo,Vivo X9S Plus
+Vivo,Vivo Y55A
+Vivo,Vivo Y66
+Vivo,Vivo Y66I A
+Vivo,Vivo Y66L
+Vivo,Vivo Y67A
+Vivo,Vivo Y67L
+Vivo,Vivo Y71
+Vivo,Vivo Y71A
+Vivo,Vivo Y75
+Vivo,Vivo Y75A
+Vivo,Vivo Y75S
+Vivo,Vivo Y79
+Vivo,Vivo Y79A
+Vivo,Vivo Y83
+Vivo,Vivo Y83A
+Vivo,Vivo Y85
+Vivo,Vivo Y85A
+Vivo,Vivo Z1
+Vivo,Vivo Z1I
+Vivo,Vivo Z3X
+Vivo,VP002
+vivo,X1
+vivo,X14
+vivo,X16PRO
+vivo,X23
+vivo,X30
+vivo,X70PRO
+vivo,X8
+vivo,Z01
+vivo,Z9
+wiko,T50
+Wiko,Wiko GOA-AL80 Build/Huaweigoa-AL80
+Wiko,Wiko GOA-AL80U Build/Huaweigoa-AL80U
+X30,X30 PRO
+XD,XD SEE00-2302
+XDH,XDH 25-B3
+Xenium,Xenium S705
+xiaolajiao,L9021MH
+xiaolajiao,LDE81521
+Xiaomi,2022N918
+Xiaomi,202N0915
+Xiaomi,2106118C
+Xiaomi,2201122C
+Xiaomi,2201122G
+Xiaomi,2201123C
+Xiaomi,2203121C
+Xiaomi,2210132C
+Xiaomi,2211133C
+Xiaomi,M2012K10C
+Xiaomi,M2012K11AC
+Xiaomi,M2102K1AC
+Xiaomi,MI 9
+Xiaomi,Obnako
+Xiaomi,Redmi K20 Pro
+Xiaomi,Redmi K20 Pro Premium Edition
+Xiaomi,Redmi K30 Pro
+Xiaomi,Xiaomi M2002J9E
+Xiaomi,Xiaomi M2003J15SC
+Xiaomi,Xiaomi M2004J19C
+Xiaomi,Xiaomi M2004J7AC
+Xiaomi,Xiaomi M2004J7BC
+Xiaomi,Xiaomi M2006C3LC
+Xiaomi,Xiaomi M2006C3MNG
+Xiaomi,Xiaomi M2006J10C
+Xiaomi,Xiaomi M2007J17C
+Xiaomi,Xiaomi M2007J1SC
+Xiaomi,Xiaomi M2007J20CG
+Xiaomi,Xiaomi M2007J22C
+Xiaomi,Xiaomi M2007J22G
+Xiaomi,Xiaomi M2007J3SC
+Xiaomi,Xiaomi M2010J19SC
+Xiaomi,Xiaomi M2011J18C
+Xiaomi,Xiaomi M2011K2C
+Xiaomi,Xiaomi M2012K10C
+Xiaomi,Xiaomi M2012K11AC
+Xiaomi,Xiaomi M2012K11AG
+Xiaomi,Xiaomi M2012K11C
+Xiaomi,Xiaomi M20201419
+Xiaomi,Xiaomi M2101K7BNY
+Xiaomi,Xiaomi M2101K9C
+Xiaomi,Xiaomi M2102J20SG
+Xiaomi,Xiaomi M2102J2SC
+Xiaomi,Xiaomi M2102K1AC
+Xiaomi,Xiaomi M2102K1C
+Xiaomi,Xiaomi M2103K19C
+Xiaomi,Xiaomi M2103K19G
+Xiaomi,Xiaomi M2104K10AC
+Xiaomi,Xiaomi M2105K81AC
+Xiaomi,Xiaomi M2105K81C
+Xiaomi,Xiaomi MI 10
+Xiaomi,Xiaomi MI 10 PRO
+Xiaomi,Xiaomi MI 3W
+Xiaomi,Xiaomi MI 5
+Xiaomi,Xiaomi MI 5C
+Xiaomi,Xiaomi MI 5S
+Xiaomi,Xiaomi MI 5S Plus
+Xiaomi,Xiaomi MI 5X
+Xiaomi,Xiaomi MI 6
+Xiaomi,Xiaomi MI 6X
+Xiaomi,Xiaomi MI 8
+Xiaomi,Xiaomi MI 8 Lite
+Xiaomi,Xiaomi MI 8 PRO
+Xiaomi,Xiaomi MI 8 SE
+Xiaomi,Xiaomi MI 8 UD
+Xiaomi,Xiaomi MI 9
+Xiaomi,Xiaomi MI 9 ROY
+Xiaomi,Xiaomi MI 9 SE
+Xiaomi,Xiaomi MI 9 Transparent Edition
+Xiaomi,Xiaomi MI CC 9
+Xiaomi,Xiaomi MI CC 9 Meitu Edition
+Xiaomi,Xiaomi MI CC 9E
+Xiaomi,Xiaomi MI CC9 PRO
+Xiaomi,Xiaomi MI CC9 PRO Premium Edition
+Xiaomi,Xiaomi MI MAX
+Xiaomi,Xiaomi MI MAX 2
+Xiaomi,Xiaomi MI MAX 3
+Xiaomi,Xiaomi MI MIX 2
+Xiaomi,Xiaomi MI Note 2
+Xiaomi,Xiaomi MI Note 3
+Xiaomi,Xiaomi MI PAD 4
+Xiaomi,Xiaomi MI Play
+Xiaomi,Xiaomi MI-4C
+Xiaomi,Xiaomi MIX 2
+Xiaomi,Xiaomi MIX 2S
+Xiaomi,Xiaomi MIX 3
+Xiaomi,Xiaomi MIX 3 THE Palace Museum Edition
+Xiaomi,Xiaomi Poco F2 PRO
+Xiaomi,Xiaomi Pocophone F1
+Xiaomi,Xiaomi Redmi 1
+Xiaomi,Xiaomi Redmi 4A
+Xiaomi,Xiaomi Redmi 5 Plus
+Xiaomi,Xiaomi Redmi 6
+Xiaomi,Xiaomi Redmi 6 PRO
+Xiaomi,Xiaomi Redmi 6A
+Xiaomi,Xiaomi Redmi 7
+Xiaomi,Xiaomi Redmi 7A
+Xiaomi,Xiaomi Redmi 8
+Xiaomi,Xiaomi Redmi 8A
+Xiaomi,Xiaomi Redmi K20
+Xiaomi,Xiaomi Redmi K20 PRO
+Xiaomi,Xiaomi Redmi K20 PRO Premium Edition
+Xiaomi,Xiaomi Redmi K30
+Xiaomi,Xiaomi Redmi K30 5G
+Xiaomi,Xiaomi Redmi K30 5G Speed
+Xiaomi,Xiaomi Redmi K30 PRO
+Xiaomi,Xiaomi Redmi K30 PRO Zoom Edition
+Xiaomi,Xiaomi Redmi K30I 5G
+Xiaomi,Xiaomi Redmi Note 3
+Xiaomi,Xiaomi Redmi Note 4X
+Xiaomi,Xiaomi Redmi Note 5
+Xiaomi,Xiaomi Redmi Note 7
+Xiaomi,Xiaomi Redmi Note 7 PRO
+Xiaomi,Xiaomi Redmi Note 8
+Xiaomi,Xiaomi Redmi Note 8 PRO
+Xiaomi,Xiaomi Redmi Note 9 PRO
+Xiaomi,Xiaomi Tule
+Xspb,Xspb 09
+Yandex,Yandex RenderResourcesBot
+ZH,ZH CN
+Zhihu,Zhihu 21091116UC
+Zhihu,Zhihu 23049RAD8C
+Zhihu,Zhihu LE2120
+Zhihu,Zhihu PDSM00
+Zhihu,Zhihu PEEM00
+Zhihu,Zhihu RMX2121
+Zhihu,Zhihu V1914A
+Zhihu,Zhihu V2183A
+ZTE,Z999
+ZTE,ZTE 1021L
+ZTE,ZTE 7530N
+ZTE,ZTE 7531N
+ZTE,ZTE 7532N
+ZTE,ZTE 7534N
+ZTE,ZTE 7541N
+ZTE,ZTE 7543N
+ZTE,ZTE 8012N
+ZTE,ZTE 8030N
+ZTE,ZTE 9000N
+ZTE,ZTE 9042N
+ZTE,ZTE A2018
+ZTE,ZTE A2020G PRO
+ZTE,ZTE A2021
+ZTE,ZTE A2022H
+ZTE,ZTE A2022P
+ZTE,ZTE A2023
+ZTE,ZTE A2023P
+ZTE,ZTE A2024H
+ZTE,ZTE A2122H
+ZTE,ZTE A2322
+ZTE,ZTE BA611C
+ZTE,ZTE V1000

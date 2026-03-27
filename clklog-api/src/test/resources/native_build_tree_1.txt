@@ -1,0 +1,145 @@
+[{
+	"uriPath": "com",
+	"parentUriPath": "",
+	"host": "",
+	"segment": "com",
+	"splitChar": ".",
+	"leaves": [{
+		"uriPath": "com.alltobid",
+		"parentUriPath": "com",
+		"host": "",
+		"segment": "alltobid",
+		"splitChar": ".",
+		"leaves": [{
+			"uriPath": "com.alltobid.myapplication",
+			"parentUriPath": "com.alltobid",
+			"host": "",
+			"segment": "myapplication",
+			"splitChar": ".",
+			"leaves": [{
+				"uriPath": "com.alltobid.myapplication.MainActivity",
+				"parentUriPath": "com.alltobid.myapplication",
+				"host": "",
+				"segment": "MainActivity",
+				"splitChar": ".",
+				"leaves": [],
+				"originalUriPath": ["com.alltobid.myapplication.MainActivity"],
+				"startSplitChar": false
+			}],
+			"originalUriPath": ["com.alltobid.myapplication.MainActivity"],
+			"startSplitChar": false
+		}, {
+			"uriPath": "com.alltobid.module",
+			"parentUriPath": "com.alltobid",
+			"host": "",
+			"segment": "module",
+			"splitChar": ".",
+			"leaves": [{
+				"uriPath": "com.alltobid.module.home",
+				"parentUriPath": "com.alltobid.module",
+				"host": "",
+				"segment": "home",
+				"splitChar": ".",
+				"leaves": [{
+					"uriPath": "com.alltobid.module.home.HomeShareViewFragment",
+					"parentUriPath": "com.alltobid.module.home",
+					"host": "",
+					"segment": "HomeShareViewFragment",
+					"splitChar": ".",
+					"leaves": [],
+					"originalUriPath": ["com.alltobid.module.home.HomeShareViewFragment"],
+					"startSplitChar": false
+				}, {
+					"uriPath": "com.alltobid.module.home.NewHomeFragment",
+					"parentUriPath": "com.alltobid.module.home",
+					"host": "",
+					"segment": "NewHomeFragment",
+					"splitChar": ".",
+					"leaves": [],
+					"originalUriPath": ["com.alltobid.module.home.NewHomeFragment"],
+					"startSplitChar": false
+				}],
+				"originalUriPath": ["com.alltobid.module.home.HomeShareViewFragment", "com.alltobid.module.home.NewHomeFragment"],
+				"startSplitChar": false
+			}, {
+				"uriPath": "com.alltobid.module.car",
+				"parentUriPath": "com.alltobid.module",
+				"host": "",
+				"segment": "car",
+				"splitChar": ".",
+				"leaves": [{
+					"uriPath": "com.alltobid.module.car.ApplyListActivity",
+					"parentUriPath": "com.alltobid.module.car",
+					"host": "",
+					"segment": "ApplyListActivity",
+					"splitChar": ".",
+					"leaves": [],
+					"originalUriPath": ["com.alltobid.module.car.ApplyListActivity"],
+					"startSplitChar": false
+				}],
+				"originalUriPath": ["com.alltobid.module.car.ApplyListActivity"],
+				"startSplitChar": false
+			}, {
+				"uriPath": "com.alltobid.module.mine",
+				"parentUriPath": "com.alltobid.module",
+				"host": "",
+				"segment": "mine",
+				"splitChar": ".",
+				"leaves": [{
+					"uriPath": "com.alltobid.module.mine.MineFragment",
+					"parentUriPath": "com.alltobid.module.mine",
+					"host": "",
+					"segment": "MineFragment",
+					"splitChar": ".",
+					"leaves": [],
+					"originalUriPath": ["com.alltobid.module.mine.MineFragment"],
+					"startSplitChar": false
+				}],
+				"originalUriPath": ["com.alltobid.module.mine.MineFragment"],
+				"startSplitChar": false
+			}],
+			"originalUriPath": ["com.alltobid.module.car.ApplyListActivity", "com.alltobid.module.home.HomeShareViewFragment", "com.alltobid.module.home.NewHomeFragment", "com.alltobid.module.mine.MineFragment"],
+			"startSplitChar": false
+		}],
+		"originalUriPath": ["com.alltobid.module.car.ApplyListActivity", "com.alltobid.module.home.HomeShareViewFragment", "com.alltobid.module.home.NewHomeFragment", "com.alltobid.module.mine.MineFragment", "com.alltobid.myapplication.MainActivity"],
+		"startSplitChar": false
+	}],
+	"originalUriPath": ["com.alltobid.module.car.ApplyListActivity", "com.alltobid.module.home.HomeShareViewFragment", "com.alltobid.module.home.NewHomeFragment", "com.alltobid.module.mine.MineFragment", "com.alltobid.myapplication.MainActivity"],
+	"startSplitChar": false
+}, {
+	"uriPath": "alltobid",
+	"parentUriPath": "",
+	"host": "",
+	"segment": "alltobid",
+	"splitChar": ".",
+	"leaves": [{
+		"uriPath": "alltobid.ZCNewHomeViewController",
+		"parentUriPath": "alltobid",
+		"host": "",
+		"segment": "ZCNewHomeViewController",
+		"splitChar": ".",
+		"leaves": [],
+		"originalUriPath": ["alltobid.ZCNewHomeViewController"],
+		"startSplitChar": false
+	}, {
+		"uriPath": "alltobid.ZCMyApplyListViewController",
+		"parentUriPath": "alltobid",
+		"host": "",
+		"segment": "ZCMyApplyListViewController",
+		"splitChar": ".",
+		"leaves": [],
+		"originalUriPath": ["alltobid.ZCMyApplyListViewController"],
+		"startSplitChar": false
+	}, {
+		"uriPath": "alltobid.ZCCarViewController",
+		"parentUriPath": "alltobid",
+		"host": "",
+		"segment": "ZCCarViewController",
+		"splitChar": ".",
+		"leaves": [],
+		"originalUriPath": ["alltobid.ZCCarViewController"],
+		"startSplitChar": false
+	}],
+	"originalUriPath": ["alltobid.ZCCarViewController", "alltobid.ZCMyApplyListViewController", "alltobid.ZCNewHomeViewController"],
+	"startSplitChar": false
+}]

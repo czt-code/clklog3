@@ -1,0 +1,43 @@
+/*
+Copyright (c) [2023~2025] [ClkLog/上海至存网络科技有限公司]. All rights reserved.
+
+This program is made available under the terms of the [ClkLog] License
+which accompanies this distribution, can be obtained from the root directory of this project.
+ 
+产品名称：ClkLog
+产品型号：CDP企业版2.0
+授权方：上海至存网络科技有限公司
+受权方：福建省亿力信息技术有限公司
+授权ID：CLKLOG-CDP2.0-C5675A2F
+版本号：V2.2.2
+发布时间：2025-12-30
+*/
+
+.el-popper {
+  margin-bottom: 0px !important;
+}
+
+.table-content {
+  margin: 12px;
+}
+
+.el-table thead {
+  font-size: 13px !important;
+  font-weight: 400;
+}
+
+.el-table .cell {
+  line-height: 16px;
+}
+
+.el-table .caret-wrapper {
+  height: 15px;
+}
+
+.el-table .sort-caret.descending {
+  bottom: -4px;
+}
+
+.el-table .sort-caret.ascending {
+  top: -3px;
+}

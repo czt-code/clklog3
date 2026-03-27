@@ -1,0 +1,70 @@
+/*
+Copyright (c) [2023~2025] [ClkLog/上海至存网络科技有限公司]. All rights reserved.
+
+This program is made available under the terms of the [ClkLog] License
+which accompanies this distribution, can be obtained from the root directory of this project.
+ 
+产品名称：ClkLog
+产品型号：CDP企业版2.0
+授权方：上海至存网络科技有限公司
+受权方：福建省亿力信息技术有限公司
+授权ID：CLKLOG-CDP2.0-C5675A2F
+版本号：V2.2.2
+发布时间：2025-12-30
+*/
+
+.el-table--enable-row-hover .el-table__body tr:hover > td {
+  background-color: #eef4fd !important;
+}
+
+.el-table--border {
+  border-color: #d8e2ef !important;
+}
+
+.el-table::before,
+.el-table--group::after,
+.el-table--border::after {
+  content: "";
+  position: absolute;
+  background-color: #d8e2ef;
+  z-index: 1;
+}
+
+.el-radio {
+  color: #194580;
+}
+
+.el-radio__input.is-checked + .el-radio__label {
+  color: #194580 !important;
+}
+
+.el-radio-button__inner {
+  color: #194580;
+}
+
+.public_font_color {
+  color: #194580 !important;
+}
+
+.public_indicator {
+  background-color: #fbfcfe !important;
+  border: 1px solid #d8e2ef !important;
+}
+
+.el-popover {
+  background-color: #fff;
+  border: 1px solid #d8e2ef;
+  box-shadow: 0 0 0 0 rgba(0, 0, 0, 0) !important;
+}
+
+.el-input__inner {
+  border: 1px solid #d8e2ef;
+}
+
+.public_border_color {
+  border: 1px solid #d8e2ef;
+}
+
+.el-radio-button__orig-radio:disabled + .el-radio-button__inner {
+  border-color: #d8e2ef;
+}

@@ -1,0 +1,3 @@
+[submodule "clklog-core"]
+	path = clklog-core
+	url = https://git.zcunsoft.com/clklog/pro/clklog-core.git

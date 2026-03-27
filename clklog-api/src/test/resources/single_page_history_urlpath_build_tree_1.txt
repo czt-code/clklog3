@@ -1,0 +1,82 @@
+[{
+	"uriPath": "",
+	"parentUriPath": "",
+	"host": "",
+	"segment": "",
+	"splitChar": "/",
+	"leaves": [],
+	"originalUriPath": ["/web/detail/forgetPass", "/web/user/cashout", "/web/user/wallet", "/ykj/list"],
+	"startSplitChar": true
+}, {
+	"uriPath": "web",
+	"parentUriPath": "",
+	"host": "",
+	"segment": "web",
+	"splitChar": "/",
+	"leaves": [{
+		"uriPath": "web/detail",
+		"parentUriPath": "web",
+		"host": "",
+		"segment": "detail",
+		"splitChar": "/",
+		"leaves": [{
+			"uriPath": "web/detail/forgetPass",
+			"parentUriPath": "web/detail",
+			"host": "",
+			"segment": "forgetPass",
+			"splitChar": "/",
+			"leaves": [],
+			"originalUriPath": ["/web/detail/forgetPass"],
+			"startSplitChar": true
+		}],
+		"originalUriPath": ["/web/detail/forgetPass"],
+		"startSplitChar": true
+	}, {
+		"uriPath": "web/user",
+		"parentUriPath": "web",
+		"host": "",
+		"segment": "user",
+		"splitChar": "/",
+		"leaves": [{
+			"uriPath": "web/user/cashout",
+			"parentUriPath": "web/user",
+			"host": "",
+			"segment": "cashout",
+			"splitChar": "/",
+			"leaves": [],
+			"originalUriPath": ["/web/user/cashout"],
+			"startSplitChar": true
+		}, {
+			"uriPath": "web/user/wallet",
+			"parentUriPath": "web/user",
+			"host": "",
+			"segment": "wallet",
+			"splitChar": "/",
+			"leaves": [],
+			"originalUriPath": ["/web/user/wallet"],
+			"startSplitChar": true
+		}],
+		"originalUriPath": ["/web/user/cashout", "/web/user/wallet"],
+		"startSplitChar": true
+	}],
+	"originalUriPath": ["/web/detail/forgetPass", "/web/user/cashout", "/web/user/wallet"],
+	"startSplitChar": true
+}, {
+	"uriPath": "ykj",
+	"parentUriPath": "",
+	"host": "",
+	"segment": "ykj",
+	"splitChar": "/",
+	"leaves": [{
+		"uriPath": "ykj/list",
+		"parentUriPath": "ykj",
+		"host": "",
+		"segment": "list",
+		"splitChar": "/",
+		"leaves": [],
+		"originalUriPath": ["/ykj/list"],
+		"startSplitChar": true
+	}],
+	"originalUriPath": ["/ykj/list"],
+	"startSplitChar": true
+}]
